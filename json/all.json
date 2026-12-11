@@ -26,14 +26,193 @@
     "label": "all",
     "content": [
         {
+            "title": "Mashiro’s Baumkuchen",
+            "url": "https://mashiro.best",
+            "avatar": "https://mashiro.best/avatar.jpg",
+            "description": "Try to Keep Stoic & Curiosity!",
+            "url-friends": "https://mashiro.best/links/",
+            "url-feed": "",
+            "status": "active",
+            "avatar_status": "success",
+            "avatar_load_time": 0,
+            "avatar_fallbacks": [
+                "https://ui-avatars.com/api/?name=Mashiros+Baumkuchen&background=6366f1&color=fff&size=128",
+                "https://api.dicebear.com/7.x/avataaars/svg?seed=Mashiros+Baumkuchen",
+                "https://gravatar.com/avatar/00000000000000000000000000000000?d=retro&s=128"
+            ],
+            "avatar_optimized": true
+        },
+        {
             "title": "遐说-Dorad",
             "url": "https://blog.cuger.cn",
             "avatar": "https://blog.cuger.cn/images/avatar.png",
             "description": "❤编程❤摄影，期待走遍万水千山！",
             "url-friends": "https://blog.cuger.cn/link/",
-            "url-feed": "https://blog.cuger.cn/feed/",
+            "url-feed": "https://blog.cuger.cn/atom.xml",
             "status": "active",
             "rss": [
+                {
+                    "title": "First Sunrise and Sunset of 2026 in Huangshan",
+                    "link": "https://blog.cuger.cn/en/p/fdcc/",
+                    "published": "2026-01-07T03:25:00.000Z",
+                    "published_parsed": [
+                        2026,
+                        1,
+                        7,
+                        3,
+                        25,
+                        0,
+                        2,
+                        7,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "Time flies, and it is already 2026. On a sudden impulse, I went to Huangshan for sunrise and sunset."
+                },
+                {
+                    "title": "2026第一场日出日落-黄山",
+                    "link": "https://blog.cuger.cn/p/fdcc/",
+                    "published": "2026-01-07T03:25:00.000Z",
+                    "published_parsed": [
+                        2026,
+                        1,
+                        7,
+                        3,
+                        25,
+                        0,
+                        2,
+                        7,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "白驹过隙，转眼已是2026。临时起意，前往黄山看日出日落！"
+                },
+                {
+                    "title": "[徒步]宁波九龙爱心线",
+                    "link": "https://blog.cuger.cn/en/p/2861/",
+                    "published": "2025-09-14T23:50:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        9,
+                        14,
+                        23,
+                        50,
+                        0,
+                        6,
+                        257,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "周末江浙沪爬山群再次在宁波集结，搞定宁波九龙爱心线~"
+                },
+                {
+                    "title": "[徒步]宁波九龙爱心线",
+                    "link": "https://blog.cuger.cn/p/2861/",
+                    "published": "2025-09-14T15:50:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        9,
+                        14,
+                        15,
+                        50,
+                        0,
+                        6,
+                        257,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "周末江浙沪爬山群再次在宁波集结，搞定宁波九龙爱心线~"
+                },
+                {
+                    "title": "Xianju Gongyu Hiking and Lirengu Creek Tracing",
+                    "link": "https://blog.cuger.cn/en/p/e18/",
+                    "published": "2025-08-24T14:11:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        8,
+                        24,
+                        14,
+                        11,
+                        0,
+                        6,
+                        236,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "A two-day weekend trip to Xianju with friends for hiking and creek tracing. The intensity was high, but the experience was excellent."
+                },
+                {
+                    "title": "[徒步]仙居公盂徒步+丽人谷溯溪(多图)",
+                    "link": "https://blog.cuger.cn/p/e18/",
+                    "published": "2025-08-24T14:11:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        8,
+                        24,
+                        14,
+                        11,
+                        0,
+                        6,
+                        236,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "周末和朋友到仙居徒步＋溯溪，两天一夜，强度拉满~游玩体验非常棒！"
+                },
+                {
+                    "title": "Batch Highlight Citations in Blue for Zotero and EndNote",
+                    "link": "https://blog.cuger.cn/en/p/c3c6/",
+                    "published": "2025-08-20T07:08:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        8,
+                        20,
+                        7,
+                        8,
+                        0,
+                        2,
+                        232,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "A Word macro for quickly changing citation field colors, useful for references generated by Zotero, EndNote, and similar tools."
+                },
+                {
+                    "title": "文献引用批量标注蓝色-Zotero/EndNote",
+                    "link": "https://blog.cuger.cn/p/c3c6/",
+                    "published": "2025-08-20T07:08:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        8,
+                        20,
+                        7,
+                        8,
+                        0,
+                        2,
+                        232,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "分享找到的快速将Word中的参考文献改为指定颜色的宏脚本，可适用于Zotero和EndNote等软件所生成的引文格式，支持多种引用格式。"
+                },
+                {
+                    "title": "[出差]内蒙草原风光",
+                    "link": "https://blog.cuger.cn/en/p/2817/",
+                    "published": "2025-07-15T23:46:00.000Z",
+                    "published_parsed": [
+                        2025,
+                        7,
+                        15,
+                        23,
+                        46,
+                        0,
+                        1,
+                        196,
+                        0
+                    ],
+                    "author": "Dorad",
+                    "summary": "项目需要，到内蒙出差，风光还不错～"
+                },
                 {
                     "title": "[出差]内蒙草原风光",
                     "link": "https://blog.cuger.cn/p/2817/",
@@ -49,174 +228,12 @@
                         196,
                         0
                     ],
-                    "author": null,
+                    "author": "Dorad",
                     "summary": "项目需要，到内蒙出差，风光还不错～"
-                },
-                {
-                    "title": "[徒步]浙东小九寨",
-                    "link": "https://blog.cuger.cn/p/c2c0/",
-                    "published": "2025-05-25T06:00:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        5,
-                        25,
-                        6,
-                        0,
-                        0,
-                        6,
-                        145,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "4月和几位好友共同徒步浙东小九寨~"
-                },
-                {
-                    "title": "[徒步]西湖小猫线",
-                    "link": "https://blog.cuger.cn/p/4a98/",
-                    "published": "2025-05-25T03:54:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        5,
-                        25,
-                        3,
-                        54,
-                        0,
-                        6,
-                        145,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "5月的尾巴，和小伙伴徒步西湖小猫线~"
-                },
-                {
-                    "title": "微软Office365家庭版拼车5年180",
-                    "link": "https://blog.cuger.cn/p/875c/",
-                    "published": "2025-04-11T07:09:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        4,
-                        11,
-                        7,
-                        9,
-                        0,
-                        4,
-                        101,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "微软Office365家庭版拼车，5年¥180，带Office正版三件套+OneDrive 1T空间，还剩4车位！"
-                },
-                {
-                    "title": "2024浏阳跨年烟火",
-                    "link": "https://blog.cuger.cn/p/dd35/",
-                    "published": "2025-02-12T14:45:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        2,
-                        12,
-                        14,
-                        45,
-                        0,
-                        2,
-                        43,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "2024年最后一个周末，三五好友，驱车前往浏阳凑热闹，看到了人生最美的烟火！"
-                },
-                {
-                    "title": "一路向北-广西",
-                    "link": "https://blog.cuger.cn/p/e15c/",
-                    "published": "2025-01-14T14:26:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        1,
-                        14,
-                        14,
-                        26,
-                        0,
-                        1,
-                        14,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "5月水逆，邀好友同游广西。"
-                },
-                {
-                    "title": "2025你好",
-                    "link": "https://blog.cuger.cn/p/d3e1/",
-                    "published": "2025-01-01T15:33:00.000Z",
-                    "published_parsed": [
-                        2025,
-                        1,
-                        1,
-                        15,
-                        33,
-                        0,
-                        2,
-                        1,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "转眼就2025了，成年后的时光总是在不经意间溜走。"
-                },
-                {
-                    "title": "落日余晖——武汉东湖",
-                    "link": "https://blog.cuger.cn/p/d4e9/",
-                    "published": "2024-11-10T13:39:00.000Z",
-                    "published_parsed": [
-                        2024,
-                        11,
-                        10,
-                        13,
-                        39,
-                        0,
-                        6,
-                        315,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "近日天气甚好，有幸看到东湖绝美日落！"
-                },
-                {
-                    "title": "博士论文盲审通过",
-                    "link": "https://blog.cuger.cn/p/4bc8/",
-                    "published": "2024-11-06T13:44:00.000Z",
-                    "published_parsed": [
-                        2024,
-                        11,
-                        6,
-                        13,
-                        44,
-                        0,
-                        2,
-                        311,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "近期博士论文盲审通过啦！"
-                },
-                {
-                    "title": "青海出差",
-                    "link": "https://blog.cuger.cn/p/5771/",
-                    "published": "2024-09-29T10:14:00.000Z",
-                    "published_parsed": [
-                        2024,
-                        9,
-                        29,
-                        10,
-                        14,
-                        0,
-                        6,
-                        273,
-                        0
-                    ],
-                    "author": null,
-                    "summary": "此前心心念念想到青海玩耍，没想到第一次到是因为出差。"
                 }
             ],
             "avatar_status": "success",
-            "avatar_load_time": 82,
+            "avatar_load_time": 0,
             "avatar_fallbacks": [
                 "https://ui-avatars.com/api/?name=遐说-Dorad&background=6366f1&color=fff&size=128",
                 "https://api.dicebear.com/7.x/avataaars/svg?seed=遐说-Dorad",
@@ -234,188 +251,188 @@
             "status": "active",
             "rss": [
                 {
-                    "title": "给 Sanic 应用添加断点续传支持",
-                    "link": "https://dmesg.app/sanic-range.html",
-                    "published": "Thu, 01 May 2025 07:26:22 +0000",
+                    "title": "开个 IPv6，差点又把小米 AX3600 搞成砖",
+                    "link": "https://dmesg.app/qcom-ecm.html",
+                    "published": "Fri, 11 Dec 2026 12:15:29 GMT",
                     "published_parsed": [
-                        2025,
-                        5,
-                        1,
-                        7,
-                        26,
-                        22,
-                        3,
-                        121,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "前段时间闲得无聊，用sanic写了个临时文件网盘，名字比较奇怪就叫“新疆大盘鸡”。长这样 支持打开网页上传文件 [&#8230;]"
-                },
-                {
-                    "title": "使用50行Python代码实现一个Azure OpenAI Proxy",
-                    "link": "https://dmesg.app/py-azure-oai-proxy.html",
-                    "published": "Sun, 16 Mar 2025 11:59:39 +0000",
-                    "published_parsed": [
-                        2025,
-                        3,
-                        16,
+                        2026,
+                        12,
                         11,
-                        59,
-                        39,
-                        6,
-                        75,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "Azure OpenAI和OpenAI提供的服务基本一致的，除了了Azure 更新会慢一点之外，最大的区别是请 [&#8230;]"
-                },
-                {
-                    "title": "使用Python 通过K线计算技术指标，并用 LLM 预测趋势",
-                    "link": "https://dmesg.app/candlestick-llm.html",
-                    "published": "Thu, 12 Dec 2024 06:22:30 +0000",
-                    "published_parsed": [
-                        2024,
                         12,
-                        12,
-                        6,
-                        22,
-                        30,
-                        3,
-                        347,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "经常混币圈、股票和外汇的朋友们都知道有一个东西叫 K线，大概长这样 同时你也可以选择添加更多的图表，如布林线、 [&#8230;]"
-                },
-                {
-                    "title": "把 Cloudflare WARP 转换为 http 代理",
-                    "link": "https://dmesg.app/warp-http-proxy.html",
-                    "published": "Sun, 03 Nov 2024 12:53:15 +0000",
-                    "published_parsed": [
-                        2024,
-                        11,
-                        3,
-                        12,
-                        53,
                         15,
-                        6,
-                        308,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "这篇文章在 2025年05月27日17:43:28 更新了哦~Cloduflare WARP真的非常好用，并且 [&#8230;]"
-                },
-                {
-                    "title": "用 Azure Container Apps 运行PHP网站",
-                    "link": "https://dmesg.app/aca-php.html",
-                    "published": "Sat, 12 Oct 2024 07:10:27 +0000",
-                    "published_parsed": [
-                        2024,
-                        10,
-                        12,
-                        7,
-                        10,
-                        27,
-                        5,
-                        286,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "既然是容器，那么也可以跑数据库的吧？那只要再加上一个PHP，就可以跑 WordPress、Typecho之类的 [&#8230;]"
-                },
-                {
-                    "title": "Azure Container Apps 连接到虚拟机并配置CPU自动缩放",
-                    "link": "https://dmesg.app/aca-vm-scale.html",
-                    "published": "Sun, 06 Oct 2024 07:24:51 +0000",
-                    "published_parsed": [
-                        2024,
-                        10,
-                        6,
-                        7,
-                        24,
-                        51,
-                        6,
-                        280,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "我的所有的代码最终都做成了 Docker image，因此可以非常方便的拿出来部署，自然也可以部署在各种 ma [&#8230;]"
-                },
-                {
-                    "title": "使用 Cloudflare Worker获取图片元数据",
-                    "link": "https://dmesg.app/worker-image-metadata.html",
-                    "published": "Sat, 28 Sep 2024 09:56:24 +0000",
-                    "published_parsed": [
-                        2024,
-                        9,
-                        28,
-                        9,
-                        56,
-                        24,
-                        5,
-                        272,
-                        0
-                    ],
-                    "author": "Benny小土豆",
-                    "summary": "这篇文章在 2024年10月05日23:31:04 更新了哦~WebP Cloud 提供一个接口，可以用于获取 [&#8230;]"
-                },
-                {
-                    "title": "将 Cloudflare Workers 迁移到 Azure Function",
-                    "link": "https://dmesg.app/workers-function.html",
-                    "published": "Fri, 27 Sep 2024 06:18:33 +0000",
-                    "published_parsed": [
-                        2024,
-                        9,
-                        27,
-                        6,
-                        18,
-                        33,
+                        29,
                         4,
-                        271,
+                        345,
                         0
                     ],
-                    "author": "Benny小土豆",
-                    "summary": "WebP Cloud Services使用 Cloudflare Workers进行回源来保证原站服务器IP不 [&#8230;]"
+                    "author": null,
+                    "summary": "<p>这也不是我第一次把这台 AX3600 搞成砖了。上一次还是在 2021 年，至于为什么买完两天就变砖了，<a href=\"https://dmesg.app/fix-ax3600.html\">详见《小米AX3600救砖》</a>。不过这次好歹不用拆机。</p>\n<hr />\n<p>在外面用 Tailscale 连回家，总要绕道美国的 Relay，RDP一卡一卡的。</p>\n<p>家里的网络拓扑是：<code>中国电信 SDN 天翼网关（中兴 ZXHN F450AV9） -&gt; OpenWrt 路由器（DHCP） -&gt; 内网设备</code>。</p>\n<p>我原本想能不能把这个光猫改成桥接，这样 P2P 打洞就方便了。于是拿网线直连光猫，让 Gemini 和 GPT 一起研究看看有没有办法。</p>\n<p>GPT 一顿分析，给出了一些不痛不痒的结论；Gemini 倒是给了一句关键提示：</p>\n<blockquote>虽然你在当前网段完全扫不到桌上的中兴光猫，但它内部通常仍保留了底层的 192.168.1.1 维护接口。</blockquote>\n<h2>破解电信SDN网关</h2>\n<p>那就给电脑网卡挂了个临时副 IP：</p>\n<pre><code>sudo ifconfig en7 alias 192.168.1.2 netmask 255.255.255.0</code></pre>\n<p>又让它俩接着研究了一下，Gemini 竟然找到了默认管理密码，还顺便发现了一个未鉴权的API：<code>http://192.168.1.1/appapi/getstat/000000</code>。这个接口会直接展示一堆诊断信息，比如固件版本号、运行状态、芯片温度、光功率等等。</p>\n<p><img alt=\"2026-12-11 12.16.09.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M9HVAAB0J0F3RNBBYEF7NGRS.01M9HVAB04AAE197EREMC8KP1K.jpg\" /></p>\n<p>这东西有点像瘦客户端，路由和控制全在电信机房，没有特殊办法是连不上 Telnet 或 SSH 的，改桥接的路子基本就断了。</p>\n<h2>竟然有IPv6</h2>\n<p>但在这个过程中，我偶然发现这台光猫其实会给下级设备下发 IPv6！那为什么我路由器下面的设备全都没拿到？</p>\n<p>Gemini 上路由器检查了一圈，说找到原因了：连路由器自己都没拿到 IPv6——因为压根没建 <code>wan6</code> 接口，WAN 口上没有任何公网 IPv6 地址，LAN 口的 IPv6 通告也是关闭的。</p>\n<p>那简单，配置个 <code>wan6</code> 中继模式就行了！行走网络这么多年，这还不是手到擒来。</p>\n<p>于是打开 LuCI -&gt; 网络 -&gt; 接口，创建 <code>wan6</code>，点击“保存 &amp; 应用”——然后网页就卡住了。低头一看，路由器狂闪黄灯，死机了？</p>\n<p>Gemini 排查了一通，定位到原因：<strong>高通早期 NSS 驱动的Bug（</strong><code><strong>qca-nss-ecm</strong></code><strong> IPv6 硬件加速死机缺陷）</strong>，一旦有 IPv6 流量经过加速引擎，就会直接触发 Kernel Panic。</p>\n<p>那简单，先临时禁用它的 IPv6 硬件加速试试：</p>\n<pre><code># 1. 仅停止高通 ECM 的 IPv6 硬件加速（保留 IPv4 硬件加速）\necho 1 &gt; /sys/kernel/debug/ecm/front_end_ipv6_stop\nsysctl -w net.bridge.bridge-nf-call-ip6tables=0\n\n# 2. 临时允许 WAN 口接收电信光猫的 IPv6 路由通告\nsysctl -w net.ipv6.conf.br-wan.accept_ra=2\n\n# 3. 测试连通性\nsleep 3\nping -6 -c 4 2400:3200::1</code></pre>\n<p>Ping 通了，而且没重启！那看来问题解决了，写个开机启动项永久禁用高通的 IPv6 加速：</p>\n<pre><code>cat &lt;&lt; 'EOF' &gt; /etc/init.d/z-no-ecm-ipv6\n#!/bin/sh /etc/rc.common\nSTART=19\nstart() {\n    [ -f /sys/kernel/debug/ecm/front_end_ipv6_stop ] &amp;&amp; echo 1 &gt; /sys/kernel/debug/ecm/front_end_ipv6_stop\n    sysctl -w net.bridge.bridge-nf-call-ip6tables=0 &gt;/dev/null 2&gt;&amp;1\n}\nEOF\nchmod +x /etc/init.d/z-no-ecm-ipv6\n/etc/init.d/z-no-ecm-ipv6 enable\n/etc/init.d/z-no-ecm-ipv6 start\nsed -i '/bridge-nf-call-ip6tables/d' /etc/sysctl.d/qca-nss-ecm.conf</code></pre>\n<p>接着用 UCI 命令行把 <code>wan6</code> 和 <code>lan</code> 的中继配好：</p>\n<pre><code># 清理临时内核参数，交给 OpenWrt 统一接管\nsysctl -w net.ipv6.conf.br-wan.accept_ra=0\n\n# 1. 新建 wan6 接口\nuci set network.wan6=interface\nuci set network.wan6.proto='dhcpv6'\nuci set network.wan6.ifname='@wan'\nuci set network.wan6.reqaddress='try'\nuci set network.wan6.reqprefix='auto'\nuci set network.wan6.sourcefilter='0'\n\n# 2. 把 wan6 设为中继的上游主接口\nuci set dhcp.wan6=dhcp\nuci set dhcp.wan6.interface='wan6'\nuci set dhcp.wan6.ignore='1'\nuci set dhcp.wan6.master='1'\nuci set dhcp.wan6.ra='relay'\nuci set dhcp.wan6.dhcpv6='relay'\nuci set dhcp.wan6.ndp='relay'\n\n# 3. 把 lan 设为中继的下游接口\nuci set dhcp.lan.ra='relay'\nuci set dhcp.lan.dhcpv6='relay'\nuci set dhcp.lan.ndp='relay'\n\n# 4. 保存并平滑启动\nuci commit network\nuci commit dhcp\n/etc/init.d/network reload\nifup wan6\n/etc/init.d/odhcpd restart</code></pre>\n<p>结果在执行到 <code>ifup wan6</code> 时，<strong>又死机了！</strong></p>\n<p>而且这次死得更彻底，直接循环重启。从状态灯上看，先是闪烁琥珀色，然后亮一下蓝灯，瞬间又跳回琥珀色，反复好几次，估计是 Kernel Panic。</p>\n<p>没办法，我赶紧把连光猫的那根网线拔了，等路由器成功启动后，连上去把 <code>wan6</code> 删掉，再把光猫网线插回去。</p>\n<p>Gemini 先是夸我脑筋转得快，知道拔线救砖，随后在防火墙自定义规则里找到了循环死机原因：</p>\n<pre><code>ip6tables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 53\nip6tables -t nat -A PREROUTING -p tcp --dport 53 -j REDIRECT --to-ports 53</code></pre>\n<p>一旦 <code>wan6</code> 上线，内网流量命中规则依然会触发panic，也就是我看到的反复循环重启的现象。</p>\n<h2>啊，高通，又是你的bug，还好不是博通</h2>\n<p>这版 <code>ecm.ko</code> 有硬伤，Gemini 给出了三个方案：</p>\n<ol>\n<li><strong>物理旁路</strong>：PVE 第二个网卡直接插光猫，把这个口单独分给跑 Tailscale 的虚拟机。</li>\n<li><strong>彻底停用 </strong><code><strong>qca-nss-ecm</strong></code>：这样 IPv4 硬件加速也没了（虽然我也就 200Mbps 的出网带宽，四核 A53 纯软转发应该也够用，但还是舍不得）。</li>\n<li><strong>升级或重编模块</strong>：不能随便拿别人的 <code>.ko</code> 替换，必须找当年编译这套固件的原环境打补丁重编。</li>\n</ol>\n<p>看到方案 1 时我其实已经心动了，正琢磨着手里好像没有多余的网线——树莓派占了一条网线，要不把树莓派换成连 Wi-Fi，匀一根网线给 PVE？</p>\n<p>结果尝试让树莓派通过 Netplan 连 Wi-Fi 时，<strong>根本连不上！</strong> 以前在瑞典公司就因为树莓派连不上 Wi-Fi 踩过坑，折腾一天都没修好，所以我立刻反应过来：是不是 WPA 协议的问题？树莓派 4B + Ubuntu 22.04 好像不支持 <code>WPA2/WPA3 Mixed SAE</code>。排查了一番果然，博通无线固件对混合加密支持有问题。</p>\n<blockquote>顺便插播一条小提示：如果你手里有<strong>青萍空气检测仪 Lite（固件版本 2.1.7_0485）</strong>发现怎么也连不上家里 Wi-Fi，那也可以检查下路由器是不是开了 WPA2/WPA3 Mixed。</blockquote>\n<blockquote>这家伙只支持第一代 WPA（连 WPA2 都不支持）！别去折腾什么 802.11k/v/r 漫游协议了，把热点改成 WPA/WPA2 PSK (CCMP) 就好。</blockquote>\n<blockquote>也不知道他们从哪找的供应链大师😂，2020 年发布的智能家居设备居然还要兼容 2003 年的 WPA，而当时 WPA3 都已经发布两年了。</blockquote>\n<p>好的，差点开启支线剧情。给树莓派升级 EEPROM 和 Ubuntu 26.04 就支持 WPA3-SAE了😆。</p>\n<p>拉回正题！看到方案 3 时我眼睛都亮了：<a href=\"https://dmesg.app/fix-ax3600.html\">当年的编译环境，</a><strong><a href=\"https://dmesg.app/fix-ax3600.html\">我有啊！</a></strong>整整留了 4 个 tag，编译前环境、编译产物和完整 <code>build_dir</code> 全都在！</p>\n<p>于是去<a href=\"https://www.vultr.com/?ref=6864780\"> Vultr 开了台机器</a>，选了 80G 硬盘的 <code>vc2-2c-4gb</code>，结果拉完镜像差点还不够用。</p>\n<p>给 Gemini 授权登录服务器，它进去一顿检查直接宣布<strong>中头奖了</strong>：</p>\n<ol>\n<li>路由器的 <code>ecm.ko</code> 和 <code>ghcr.io/bennythink/lede:220505</code> 镜像里 <code>build_dir</code> 的版本、MD5、GCC 工具链、内核时间戳<strong>一模一样</strong>（废话，这本来就是我当年拿<strong>神秘超高配免费 VM</strong> 编译完直接推上去留作备份的）</li>\n<li>顺着源码看了一遍，找到了那几处 IPv6 的代码</li>\n<li>打好补丁编译出新模块 <code>ecm-noipv6.ko</code>：<strong>保留 IPv4 的 NSS 硬件加速，把 IPv6 的相关代码删除</strong>。</li>\n</ol>\n<p>把新模块传回路由器内存 <code>/tmp</code> 先测试：</p>\n<pre><code># 从编译机中转传到路由器内存\nscp root@&lt;build-server&gt;:/tmp/ecmout/ecm-noipv6.ko /tmp/ecm-noipv6.ko\n# 因为没有sftp-server 所以要加 -O\nscp -O /tmp/ecm-noipv6.ko root@&lt;router-ip&gt;:/tmp/ecm-noipv6.ko</code></pre>\n<p>在路由器上卸载旧模块，加载新编译的纯 IPv4 版 <code>ecm</code>：</p>\n<pre><code>/etc/init.d/qca-nss-ecm stop\ninsmod /tmp/ecm-noipv6.ko front_end_selection=0\nsysctl -w dev.nss.general.redirect=1\nsysctl -w net.bridge.bridge-nf-call-iptables=1\nsysctl -w net.bridge.bridge-nf-call-ip6tables=0\n\n# 验证：debugfs 里只有 ecm_nss_ipv4，彻底没有 ecm_nss_ipv6 了\nls -la /sys/kernel/debug/ecm/\ncat /sys/kernel/debug/ecm/ecm_nss_ipv4/accelerated_count</code></pre>\n<p>接着挂上 <code>auto='0'</code> ，拉起 <code>wan6</code> 测试：</p>\n<pre><code>uci set network.wan6=interface\nuci set network.wan6.proto='dhcpv6'\nuci set network.wan6.ifname='@wan'\nuci set network.wan6.reqaddress='try'\nuci set network.wan6.reqprefix='auto'\nuci set network.wan6.sourcefilter='0'\nuci set network.wan6.auto='0'\n\nuci commit network\n/etc/init.d/network reload\nifup wan6\n/etc/init.d/odhcpd restart</code></pre>\n<p>惊喜的是这次不但没死机，还发现光猫其实直接给路由器下发了原生 <strong>IPv6-PD 子网前缀</strong>。那就不用中继代理了，直接用 <code>server</code> 模式：</p>\n<pre><code>uci set network.lan.ip6assign='64'\nuci -q delete dhcp.wan6\nuci set dhcp.lan.ra='server'\nuci set dhcp.lan.dhcpv6='server'\nuci -q delete dhcp.lan.ndp\n\nuci commit network\nuci commit dhcp\n/etc/init.d/network reload\n/etc/init.d/odhcpd restart</code></pre>\n<p>确认一切正常后，把新模块正式写入闪存并开启 <code>wan6</code> 开机自启：</p>\n<pre><code>cp /lib/modules/5.10.100/ecm.ko /root/ecm.ko.orig.bak\ncp /tmp/ecm-noipv6.ko /lib/modules/5.10.100/ecm.ko\nsed -i '/bridge-nf-call-ip6tables/d' /etc/sysctl.d/qca-nss-ecm.conf\nsed -i '/bridge-nf-call-ip6tables=1/d' /etc/init.d/qca-nss-ecm\nuci set network.wan6.auto='1'\nuci commit network\nsync</code></pre>\n<p>重启完路由器，切到手机热点测了一下 Tailscale：</p>\n<pre><code>$ tailscale ping tm\npong from tm (100.x.x.x) via [240e:xxxx:xxxx:xxxx::xxx]:41641 in 85ms</code></pre>\n<p>牛逼！ RDP 连上去试了下，非常稳，再也没有绕道海外的高延迟了。</p>\n<p>后来发现，早在 2022 年 2 月，就有<a href=\"https://www.right.com.cn/forum/thread-5979926-1-1.html\">恩山网友反馈 AX3600 开启 IPv6 后会莫名重启</a>，最后干脆放弃了 IPv6。虽然没有日志可以确认是不是同一个 Bug，但症状实在太像了，说不准就是一样的。</p>\n<p>合着这个坑可能四年多以前就挖好了，一直等着我来踩。</p>\n<hr />\n<p><img alt=\"20261210193741_3303_264.png\" src=\"https://dmesg.app/_emdash/api/media/file/01M9HVQQW2RCNRS5MNK2300VSQ.01M9HVQRACY9JZE0RX9R0YNJ2K.png\" /></p>\n<p>不得不说这次 Gemini 上大分，隔壁 GPT 像极了打工人，问一句说一句、出活不多（虽然也比我强百倍就是了）。AI还是强啊，这换以前早就放弃了</p>\n<hr />\n<p><strong>感谢</strong><strong><a href=\"https://nova.moe/\"> Nova</a></strong><strong> 的歌迷你</strong>🤣</p>\n<p><img alt=\"photo_2026-12-11 13.31.45.jpeg\" src=\"https://dmesg.app/_emdash/api/media/file/01M9HVPSZD1B2D4833H287N8EA.01M9HVPTDQR2CARNJ17TBQBV9K.jpeg\" /></p>\n<hr />\n<p>好想让他俩再比拼一下别的，比如某些只提供 App 而不支持 Clash 订阅的机场……</p>\n<p>剧透：2026 年 8 月 6 日，zuiyu 在我的提示下用不同模型试了一下：</p>\n<ul>\n<li><strong>GPT 5.6 High</strong>：11:25 开始，11:57 出结果，也就半小时；</li>\n<li><strong>GLM 5.2</strong>：跑了一个小时还没解出来，给了几轮对话提示，干了 28M token，前后耗了 4 个小时；</li>\n<li><strong>Kimi-K3</strong>：一直在跟 <code>/api/v1</code> 做斗争，好不容易找到了正确的订阅地址结果还是失败，直接把 Codex 干崩溃了，后面对话执行两下就断；</li>\n<li><strong>DS4 Pro</strong>：跑了半天连登录都没搞定，更菜；</li>\n<li>国产模型全军覆灭，最后 <strong>Claude Opus</strong> 搞定了，花了 1 小时。</li>\n</ul>\n<p><img alt=\"20260806155458_1486_6.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M9HVRS58MGHB8GFAK84X91RF.01M9HVRSFFKPNJ379J32XN1TE6.jpg\" /></p>"
                 },
                 {
-                    "title": "one-api/new-api性能优化：使用 ClickHouse 作为日志系统",
-                    "link": "https://dmesg.app/one-api-clickhouse.html",
-                    "published": "Sat, 21 Sep 2024 12:36:32 +0000",
+                    "title": "当所有人都在搞云原生，芬兰人选择了 useradd —— Pulsed Media Seedbox 另类测评",
+                    "link": "https://dmesg.app/pulsedmedia-seedbox.html",
+                    "published": "Thu, 03 Dec 2026 12:34:22 GMT",
                     "published_parsed": [
-                        2024,
-                        9,
-                        21,
+                        2026,
+                        12,
+                        3,
+                        12,
+                        34,
+                        22,
+                        3,
+                        337,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<h1>起因</h1>\n<p>前段时间，因为我丢失了 Oracle Cloud 的 2FA，其中一台 ARM 实例又 OOM 了。一顿找备份才发现，本来以为运行得好好的备份，其实一个都没在跑！像极了<a href=\"https://about.gitlab.com/blog/gitlab-dot-com-database-incident/\">2017年的 GitLab<br /></a></p>\n<p>后来我就……不是，ChatGPT 就写了个脚本，把关键数据通过 zstd 分卷压缩，再通过 rclone 上传到 OneDrive。</p>\n<p>但是发现 OneDrive 上的备份偶尔会失败。分卷压缩一旦有卷丢失，整个备份也就失去了意义。</p>\n<p>于是这个备份脚本我也一致没正式跑起来，只能靠家里跑 Time Machine 的那台机器跨洲 rsync。</p>\n<p>我就一直想弄一个大磁盘的大盘鸡，主要用来存储冷备份。</p>\n<p>我的要求并不高，<s><strong>待我像从前一样好</strong></s>，能 rsync、FTPS 或者 SCP 就够了。</p>\n<h2>寻找廉价大盘鸡</h2>\n<p>最开始考虑过 Hetzner：</p>\n<ul>\n<li>1TB Volume，一个月就要约 €58。</li>\n<li>1TB Storage Box，一个月约 €3.2，一年约 €38。</li>\n<li>曾经用过的 GreenCloudVPS，1TB 的套餐一年也要 $45。</li>\n</ul>\n<p>后来让 Gemini 和 ChatGPT 调研了一遍，发现了两个很有意思的商家：</p>\n<ul>\n<li>HostBrr：使用优惠券后，德国的 1TB 套餐从 €25/年降到 €15/年。</li>\n<li>Pulsed Media：一家芬兰服务商，主营产品就是 Seedbox。</li>\n</ul>\n<p>Pulsed Media 有一个名字特别长的促销活动：</p>\n<blockquote>The Eternal Väinämöinen 700 Years In The Womb Special Series - 7 Months, 700 Slots Per Month, 700 Years Giveaway.</blockquote>\n<p>简单来说，就是持续七个月、每个月放出 700 个名额的促销活动。</p>\n<p>一顿找，发现了两个很廉价且有趣的产品。</p>\n<table><tr><th>配置</th><th>Seedbox 1TB R5 10G</th><th>Seedbox 2TB R5 10G</th></tr><tr><td>存储</td><td>1TB HDD RAID5</td><td>2TB HDD RAID5</td></tr><tr><td>内存</td><td>1000 MiB</td><td>1000 MiB</td></tr><tr><td>CPU</td><td>2 线程</td><td>4 线程</td></tr><tr><td>CPU 优先级</td><td>500（Performance）</td><td>200（Standard）</td></tr><tr><td>I/O 优先级</td><td>100</td><td>125</td></tr><tr><td>入站流量</td><td>不限，10Gbps 共享</td><td>不限，10Gbps 共享</td></tr><tr><td>出站流量</td><td>10,000 GiB/月</td><td>10,000 GiB/月</td></tr><tr><td>内部流量</td><td>不限，双向 10Gbps</td><td>不限，双向 10Gbps</td></tr><tr><td>年付</td><td>€22.69</td><td>—</td></tr><tr><td>三年付</td><td>€60.89</td><td>€69.69</td></tr><tr><td>三年付折合每年</td><td>€20.30</td><td>€23.23</td></tr></table>\n<p>出站流量超过额度后会限速，从 100Mbps 逐步降至 25Mbps。2TB 套餐是黑五限量活动，限量 100 个，仅支持三年付，每人限购一个，活动截至芬兰时间 12 月 4 日星期五结束（<strong>北京时间2026年12月5日星期六早上05:59:59</strong>）</p>\n<p>需要注意的是，另一个名为 Eternal Väinämöinen - Glacier Storage Box 1TB 1G 的套餐不太一样，定位是真正的冷存储，估计是钻石盘了。😂</p>\n<p>2TB 三年的性价比爆棚啊，折合每个月 €1.94，也就人民币十几块！下班到家后我就火速下单了。</p>\n<p>本来以为这东西只是给我一个 SFTP 或者 SCP 账户，其实这也满足了我的需求。发了账号登录进去一看，竟然还有个面板？</p>\n<p><img alt=\"iShot_2026-12-03_12.26.58.png\" src=\"https://dmesg.app/_emdash/api/media/file/01M8X2GCAY27MTFZYVJK73DP2G.01M8X2GF4ZCGG9NBA92QNJ668Q.png\" /></p>\n<h2>越用越大的硬盘</h2>\n<p>Pulsed Media 还有一个挺有意思的忠诚度计划（Free Bonus Disk Policy），简单来说就是，你用得越久，硬盘容量就越大。</p>\n<ul>\n<li>服务每运行一个月，增加 0.5% 容量；</li>\n<li>账户每存在一个月，增加 0.1% 容量；</li>\n<li>每累计消费 75 欧元（扣除手续费），增加 1% 容量；</li>\n<li>每推荐一个仍在使用服务的客户，增加 2.5% 容量，最高 20%；</li>\n<li>通过 Referral 链接注册并购买服务，还能额外获得 10% 容量。</li>\n</ul>\n<p>第一次听说，硬盘还能自己长大的？而且不用吃饲料😂</p>\n<p>具体规则：<a href=\"https://wiki.pulsedmedia.com/wiki/Pulsed_Media_Free_Bonus_Disk_Policy\">Pulsed Media Free Bonus Disk Policy</a></p>\n<h2>硬件配置</h2>\n<p>先来看看我这个账户的实际配置。</p>\n<pre><code>Architecture:                x86_64\n  CPU op-mode(s):            32-bit, 64-bit\n  Address sizes:             46 bits physical, 48 bits virtual\n  Byte Order:                Little Endian\nCPU(s):                      12\n  On-line CPU(s) list:       0-11\nVendor ID:                   GenuineIntel\n  Model name:                Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz\n\n\n\ndf -h                                                                                                                                                ] 6:24 AM\nFilesystem      Size  Used Avail Use% Mounted on\nudev             63G     0   63G   0% /dev\ntmpfs            13G  6.3M   13G   1% /run\n/dev/md2        130G   14G  110G  12% /\ntmpfs            63G     0   63G   0% /dev/shm\ntmpfs           5.0M     0  5.0M   0% /run/lock\ntmpfs           4.0M     0  4.0M   0% /sys/fs/cgroup\ntmpfs            13G   44K   13G   1% /run/user/1000\ntmpfs            13G   44K   13G   1% /run/user/1001\ntmpfs            13G  188K   13G   1% /run/user/1002\ntmpfs            13G   44K   13G   1% /run/user/1003\ntmpfs            13G   44K   13G   1% /run/user/1008\ntmpfs            13G   44K   13G   1% /run/user/1006\ntmpfs            13G   44K   13G   1% /run/user/1010\ntmpfs            13G   44K   13G   1% /run/user/1011\ntmpfs            13G   44K   13G   1% /run/user/1012\n/dev/md3        236T   80T  157T  34% /home\n\nfree -h                                                                                                                                              \n               total        used        free      shared  buff/cache   available\nMem:           125Gi        22Gi        28Gi       571Mi        79Gi       103Gi\nSwap:           31Gi        14Gi        17Gi\n</code></pre>\n<table><tr><th>项目</th><th>配置</th></tr><tr><td>CPU</td><td>最多 4 个共享 CPU 线程</td></tr><tr><td>内存</td><td>1000 MiB，实际硬限制约 1.2 GiB</td></tr><tr><td>磁盘</td><td>2TB HDD RAID5，面板显示 1.79 TiB</td></tr><tr><td>磁盘硬配额</td><td>约 2.2 TiB</td></tr><tr><td>inode 软配额</td><td>937,984</td></tr><tr><td>inode 硬配额</td><td>1,172,480</td></tr><tr><td>读取 IOPS 限制</td><td>320</td></tr><tr><td>网络</td><td>10Gbps 共享</td></tr><tr><td>操作系统</td><td>Debian 12</td></tr></table>\n<p>注意，这里的 CPU 和内存是账户资源限制，并不是独占的硬件资源。</p>\n<h2>性能测试</h2>\n<p>由于这个东西用的是共享资源，我就没跑高负载的 UnixBench，只是简单地 dd 了一下。关了Page Cache真不如Class 10的SD卡；开了后就好一些，虽然可能不会持久，但是作为备份用途，也基本够用了</p>\n<pre><code># 关闭 Page Cache\ndd if=/dev/zero of=./dd.test bs=1M count=1024 oflag=direct status=progress\n\n240123904 bytes (240 MB, 229 MiB) copied, 77 s, 3.1 MB/s^C\n229+0 records in\n229+0 records out\n240123904 bytes (240 MB, 229 MiB) copied, 76.5001 s, 3.1 MB/s\n\n\n# 开了后会好一点\ndd if=/dev/zero of=./dd.test bs=1M count=1024                                                                                                        ] 6:56 AM\n^C179+0 records in\n179+0 records out\n187695104 bytes (188 MB, 179 MiB) copied, 9.127 s, 20.6 MB/s</code></pre>\n<p>从面板来看，磁盘 I/O 确实是比较繁忙的。刚开通时就看到了共享存储高负载的提示。Load Average 也很高</p>\n<pre><code>06:44:27 up 6 days,  1:25,  0 user,  load average: 43.64, 47.04, 49.08\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT</code></pre>\n<p>不过，到母鸡的 Load Average 很高，也不一定是 CPU 快累冒烟了，可能是磁盘快转冒烟了。🤣</p>\n<p>我甚至有点想写个 Python 脚本，定时采集 CPU、内存、I/O wait 和 PSI，看看这台机器一天中什么时候最闲，然后挑那个时间去跑我的 rsync。</p>\n<h2>软件功能</h2>\n<h3>SSH 和 Rootless Docker</h3>\n<p>还可以 SSH 进去，进去之后就是一个普通的 Debian Shell，只是没有 root 权限，也不能 sudo。</p>\n<p>他们还提供了 Rootless Docker，可以直接运行自己的容器。</p>\n<h3>管理面板、Public 和 WebDAV</h3>\n<p>默认提供了三个主要的访问入口：</p>\n<ul>\n<li>管理面板：管理应用、查看资源使用情况、文件管理等。<code>/user-benny/</code></li>\n<li>Public：带独立域名和 HTTPS 证书的公开访问入口。<code>/public-benny/</code></li>\n<li>WebDAV：可以通过支持 WebDAV 的客户端访问文件。<code>/webdav-benny/</code></li>\n</ul>\n<p>他们甚至给分配了一个带 SSL 证书的 Public 目录，所以我就把自己的<a href=\"https://github.com/BennyThink/xjdpj\">新疆大盘鸡</a>部署到了这里。</p>\n<p>通过 Rootless Docker 运行容器，再修改一下自己的 lighttpd 反向代理配置，就可以直接使用他们提供的 HTTPS 域名访问了，不需要额外套一层 Cloudflare Tunnel。</p>\n<h3>AI Agent</h3>\n<p>送了一个叫 Pikkumies 的 AI Agent，可以通过自然语言管理自己的 Seedbox，比如查看磁盘占用、排查服务问题、编写脚本等。</p>\n<p>他们还提供了一个兼容 OpenAI API 的网关 Virsilipas，可以把 API 拿出来给支持自定义 OpenAI 接口的客户端使用。直接 <code>cat ~/.virsilipasKey</code> 就有了</p>\n<h3>VPN 和第三方应用</h3>\n<p>还安装配置好了 WireGuard 和 OpenVPN，意味着……这还可以当 VPN 服务器。😂</p>\n<p>自带的面板也可以安装许多第三方应用，如 rclone，还有 NAS 佬常见的 ruTorrent、qBittorrent、Deluge、Jellyfin、Sonarr、Radarr 等。</p>\n<p><img alt=\"iShot_2026-12-03_12.35.22.png\" src=\"https://dmesg.app/_emdash/api/media/file/01M8X2ZDSCB79KNKH9YDK2GBEQ.01M8X2ZEVH6CW8P04CTFB9YJ9P.png\" /></p>\n<h2>系统架构</h2>\n<p>我本来以为这样一个可以 SSH 的东西，应该是通过 KVM 这种完全虚拟化技术实现的，或者至少也是 OpenVZ、LXC 之类的。</p>\n<p>我连进去一看，有趣，这根本不像是个虚拟机啊，而是直接运行在 Bare Metal 上的 Debian 12。</p>\n<p>执行几个命令就知道了：</p>\n<pre><code>systemd-detect-virt\ncat /proc/self/cgroup\nfindmnt -T &quot;$HOME&quot;\nuname -a</code></pre>\n<p><code>systemd-detect-virt</code> 返回的是 <code>none</code>，没有检测到虚拟化环境。<code>/home</code> 则是直接挂载在 <code>/dev/md3</code> 上的 ext4 文件系统，并启用了用户和用户组磁盘配额。</p>\n<p>最外面有一个 Nginx，每个用户有自己的 lighttpd。那个带 SSL 证书的 Public 域名的请求，就是通过 Nginx 转发给用户自己的 lighttpd 的。</p>\n<p>而我这个账户，本质上就是 Debian 上一个普通的非特权用户，通过 cgroups、systemd slice、Disk Quota 等机制限制资源使用。</p>\n<p>不信吗？<code>cat /etc/passwd</code>，你就明白我的意思了。🤣</p>\n<blockquote>芬兰人：要什么虚拟化技术，我的虚拟化就是 <code>useradd</code>。</blockquote>\n<p>这样做的好处就是资源利用率极高，不需要为每个用户运行一套独立的操作系统，也没有 KVM 虚拟机的额外开销。</p>\n<p>坏处就是……万一哪天来了一个 LPE（Local Privilege Escalation，本地权限提升漏洞）呢？那就好玩了🤓。<br /><br />所以啊，备份要通过AES加密，并且运行在本地的应用程序，比如我的新疆大盘鸡，可能会被其他用户发访问，所以要做鉴权。</p>\n<h3>母鸡上到底有多少用户？</h3>\n<p>比如我所在的这台母鸡，通过 <code>/etc/passwd</code>可知：</p>\n<table><tr><th>项目</th><th>数据</th></tr><tr><td>CPU</td><td>12 个逻辑 CPU</td></tr><tr><td>内存</td><td>125.8 GiB</td></tr><tr><td>/home 总容量</td><td>235.5 TiB</td></tr><tr><td>/home 剩余容量</td><td>163.9 TiB</td></tr><tr><td>已使用容量（按差值粗估）</td><td>71.6 TiB</td></tr><tr><td>普通用户账户</td><td>35 个</td></tr><tr><td>平均每账户磁盘占用（粗估）</td><td>2.05 TiB</td></tr></table>\n<p>35 个账户是通过 <code>/etc/passwd</code> 统计出来的。</p>\n<p>理论上，如果所有用户都是我这种约 1.8 TiB 软配额的套餐，不考虑超售和其他开销，这么大的磁盘可以分给约 130 个用户。</p>\n<p>这台机器上应该也有购买更大容量套餐的用户，所以不能简单地用这个数字推算实际还能卖多少个账户。</p>\n<h3>PMSS</h3>\n<p>为了管理这一套东西，他们甚至开源了一个叫 <a href=\"https://github.com/MagnaCapax/PMSS\">PMSS</a> 的项目，采用 GPLv3 许可证，主要是 PHP、Shell 等串起来的一套软件。</p>\n<p>用户创建、磁盘配额、cgroups、应用安装、反向代理、自动化运维等，都可以通过这套软件来管理。</p>\n<p>他们也明确说明了可以商业使用，所以你完全可以自己在服务器上跑这套东西，然后卖 Seedbox 给其他人，不需要支付软件授权费。</p>\n<p>换成我，估计是不舍得开源的，这多少也算个护城河吧。🤣</p>\n<h3>甚至连端口都是全开放的！</h3>\n<pre><code>nc -lvnp 38180\nlistening on [any] 38180 ...\nconnect to [x.x.x.x] from (UNKNOWN) [y.y.y.y] 57710</code></pre>\n<p><br />意味着我可以跑个xray 哈哈哈哈 但是毕竟他们也给了OpenVPN 和WireGuard</p>\n<p><strong>这哪里是 Seedbox，分明就是一台没有 root 权限、附赠2TB硬盘的廉价 Linux 服务器。</strong></p>\n<h2>他们真能赚到钱吗？</h2>\n<p>这个真不知道啊。不过他们也挺有趣的，从 2010 年运营到现在，已经 16 年了。</p>\n<h3>芬兰神话与 AI</h3>\n<p>PMSS 仓库下面甚至有一个 <a href=\"https://github.com/MagnaCapax/PMSS/blob/main/soul.md\">soul.md</a>，是给 AI 开发 Agent 编写的人格设定和行为准则。</p>\n<p>他们把 AI Agent 命名为 Sampsa Pellervoinen，应该是芬兰的神话什么的。</p>\n<p>别人给 AI 写一个 <code>AGENTS.md</code>，芬兰人给 AI 写一个 <code>soul.md</code>，还赋予了它灵魂。🤣</p>\n<h3>自有机房与成本</h3>\n<p>而且据他们自己的介绍，他们在芬兰有自有机房、自有硬件和网络，其中 Kerava 的机房还有约 100kW 的太阳能发电设施。</p>\n<p>嗯，北欧那个环境，冬天阴暗，日照时间少，可能没办法发太多电。但是冬天冷啊，散热容易。</p>\n<p>夏天日照时间十几个小时，利好发电，而且……通常也不算太热，大概二十多度吧。</p>\n<p>北欧这么暖的冬天（或者说欧洲明明纬度那么高，却还相对温暖），和北大西洋暖流以及大气环流都有关系。</p>\n<p>自有机房、自有硬件、自有网络，再加上 PMSS 自动化运维和 Linux 多用户共享模式，成本应该还是有办法降低的。至于到底能不能赚钱，我就不知道了。</p>\n<p>芬兰好啊，坐船就能到爱沙尼亚，芬兰湾蓝蓝的可好看了。（敬请期待我的 芬兰🇫🇮游记。）</p>\n<p><img alt=\"IMG_0956.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8X37JXRBXXZPG7HX750QVN7.01M8X37M2JHT1GE0KNJC4S6BGE.jpg\" /></p>\n<h2>缺点</h2>\n<p>当然，这个价格也不是没有缺点。</p>\n<ul>\n<li>毕竟是一次性预付三年，建议使用 PayPal 付款。万一商家出了问题，至少可以争议。</li>\n<li>盘子的 I/O 延迟可能比较高，拿来备份、跑 BT 应该还好，跑个重一点的应用估计就要完蛋。</li>\n<li>多用户共享同一个内核，安全隔离不如独立 KVM 虚拟机。重要数据还是加密后再上传比较好。</li>\n<li>没有 7×24 小时人工客服，毕竟人家都在自己的 <a href=\"https://pulsedmedia.com/support-charter.php\">Support Charter</a> 里说了：</li>\n</ul>\n<blockquote>But we sleep. We batch. We’re human.<br />但我们也要睡觉，我们会批量处理工作，我们也是人。🤣</blockquote>\n<h2>最后</h2>\n<p>目前我主要打算拿它来做异地加密备份，顺便开一家新疆大盘鸡芬兰分店。刚用了没多久，长期稳定性还有待观察。<br /></p>\n<p>不过三年 2TB 才 €69.69，还送 Docker、HTTPS、VPN 和 AI，还要啥自行车啊。</p>\n<p>你们芬兰人好好干，可别倒闭了……😂 <br /><br />如果感兴趣的话，我的推广链接: </p>\n<ul>\n<li>2TB 同款直达链接，€69.69 / 3年 库存80个左右，芬兰时间12月4日结束，对应北京时间2026年12月5日（星期六）早上05:59:59 <a href=\"https://pulsedmedia.com/clients/aff.php?aff=11984&amp;pid=410\">https://pulsedmedia.com/clients/aff.php?aff=11984&amp;pid=410</a></li>\n<li>还有一个1TB年付的 €22.69 库存10个 <a href=\"https://pulsedmedia.com/clients/aff.php?aff=11984&amp;pid=354\">https://pulsedmedia.com/clients/aff.php?aff=11984&amp;pid=354</a></li>\n</ul>"
+                },
+                {
+                    "title": "我的欧洲生活 法国",
+                    "link": "https://dmesg.app/europe-fr.html",
+                    "published": "Mon, 30 Nov 2026 12:36:33 GMT",
+                    "published_parsed": [
+                        2026,
+                        11,
+                        30,
                         12,
                         36,
-                        32,
-                        5,
-                        265,
+                        33,
+                        0,
+                        334,
                         0
                     ],
-                    "author": "Benny小土豆",
-                    "summary": "one-api/new-api是一款开源的OpenAI 接口管理 &#38; 分发系统，支持OpenAI、An [&#8230;]"
+                    "author": null,
+                    "summary": "<p>2024 年 5 月，离开奥地利之后，我便踏上了回家的路。整整一年都没回去了。<br />按照当时的政策，在海外的中国大陆居民可以去台湾，于是我就先去了台湾，然后从台湾回了上海。<br /><br />返回瑞典之后，看着那么好的夏天，不出去玩可真是浪费，于是我又安排了几天的法国之旅。<br />瑞典同事们看到我刚从国内回来，又要去法国，无不露出了可能是羡慕的表情😂<br /><br />此时是 6 月底，恰逢巴黎奥运会开幕前一个月。</p>\n<h2>为什么是法国？</h2>\n<p>如果要选一个建筑来代表整个欧洲，我相信很多人都会选择埃菲尔铁塔；如果选择一个城市代表欧洲，那大概率也是巴黎或者伦敦。<br /><br />法国的文化输出是顶流的。比如我非常喜欢的一本童话小说《小王子》，作者就是法国人圣埃克絮佩里。<br /><br />如果不算《圣经》这种宗教作品，《小王子》的销量在全球也算得上名列前茅。甚至法国人还把作者和小王子的形象印到了钞票上（法郎时代）。<br /><br />而且这本童话只有一两万字，真的是用极少的文字实现了世界级的文化影响力。<br /><br />2015 年，法国主导制作了一部由好莱坞导演执导的改编动画。动画我感觉……不算那么好。<br /><br />电影的制作其实也很精良，定格动画搭配 3D 动画，以现代社会的小女孩为切入点。也可能是这种经典作品根本就很难有人拍好，不仅要填充原著中人物内心的留白，还要想办法撑起一百多分钟的电影。<br /></p>\n<p>你怎么拍都会有人骂，除非你让圣埃克絮佩里本人来拍。</p>\n<blockquote>真正重要的东西，用眼睛是看不见的。</blockquote>\n<p>甚至今年（2026 年）3 月，浦江郊野公园也有一个小王子奇迹花园花卉展《爱与花的奇迹》。<br />哈哈哈，那个时候我还是和小妹妹一起去的，拍了很多漂亮的照片。<br />只是那个我深爱的玫瑰已经离开了。<br /></p>\n<p><img alt=\"DSC00027.HIF.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P3QTS485JCZAD26CD6WCJ7.01M8P3QY75RXAACHF5XBTVQ3BK.jpg\" /></p>\n<p><br />文学有雨果，哲学有伏尔泰、卢梭、孟德斯鸠，他们的启蒙思想深刻影响了现代西方政治制度。时尚界还有香奈儿、路易威登等奢侈品牌。<br /><br />巴黎作为欧洲的文化艺术中心之一，那是一定要去看看的。<br /></p>\n<h2>大巴黎与小巴黎</h2>\n<p>巴黎市本身分为 20 个区，也就是大家常说的“小巴黎”，外面还有范围更广的“大巴黎”。<br /><br />游客一来到 CDG 机场，激动地说：“啊，我终于来到了巴黎！”结果打开地图一看，在巴黎旁边的小镇 Roissy-en-France（鲁瓦西）附近。<br />就好像来到了北京大兴机场，地图一看，哦，我在廊坊。<br /></p>\n<p><img alt=\"IMG_7688.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P3V7ZAR11NT97690B5Q4S3.01M8P3V9578ZNC06PCPSYGG3D9.jpg\" /></p>\n<p>在巴黎，交通主要靠腿和公共交通。地铁售票机上可以买票，当时还是很小的一张磁条纸票。iPhone 用户也可以在钱包中使用 Navigo。</p>\n<h2>埃菲尔铁塔与战神广场</h2>\n<p>埃菲尔铁塔下方可以免费参观，登塔则是收费的，第二层和塔顶的票价不一样，最好提前购票。战神广场（Champ de Mars）就是铁塔东南侧那一大片草坪。<br /></p>\n<p><img alt=\"IMG_7719.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P3YZBVD893CNFKDAXMR37Y.01M8P3Z08ZFQ9B9ZW2S6510HHH.jpg\" /></p>\n<p><br />当时在《CoD MW3》里，法国巴黎那一关“铁娘子”场景巨大，最后甚至连埃菲尔铁塔都倒了。<br /><br />当我真正走在这片土地上的时候，也难免 P 个图恶趣味一下。就像在伦敦皮卡迪利圆环的时候，Cosplay 一下《CoD 2019》里的 Kyle “Gaz” Garrick。<br /></p>\n<p><img alt=\"iShot_2026-11-30_19.41.44.png\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P464JD22X1F4DQMSPKGKPB.01M8P46583W3TC8AP4QX7RKW7E.png\" /></p>\n<p><br />对于普通人来说，埃菲尔铁塔是法国浪漫的象征，是巴黎的地标。但是对于 CoD 和 BF 老玩家来说，这里是圣地巡礼😂<br /><br />还在埃菲尔铁塔下遇到了铜人。第一次见是在维也纳的美泉宫，我以为是真的铜人，后来才知道，我靠，是人扮演的！这也太像了，根本看不出来啊。<br /><br />他们有的还会挑你拍照或者不注意的时候吓唬人。<br /></p>\n<p><img alt=\"IMG_1283.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P48K7TC44X9N3DVZFB3A8Y.01M8P48R3KE1D8G9QRS8B58BDH.jpg\" /></p>\n<h2>凯旋门<br /></h2>\n<p>没去过，因为站在铁塔上就能看到😂<br /></p>\n<h2>卢浮宫<br /></h2>\n<p>虽然对艺术没什么鉴赏的天赋，但是来都来了，还是值得一去的。<br /><br />卢浮宫最大的震撼就是，走着走着，哎？这画不是初中历史书、美术书的插图吗？<br /><br />比如那个让青春期的男孩女孩悸动的《自由引导人民》。当时男生女生只注意看那个半露的胸，没人管这幅画的背景其实是 1830 年法国七月革命。<br /></p>\n<p><img alt=\"IMG_7874.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4C6TQKC86R76TZA82JTN6.01M8P4C82SDZ2T9Z6TP5CGMN9Q.jpg\" /></p>\n<p><br />《蒙娜丽莎》，达芬奇的代表作，人超多，而且很小<br /><br />卢浮宫里有很多裸体油画，因为……欧洲古典艺术中，人体本身就是美的重要表现形式。比如有名的《大宫女》和《瓦平松浴女》。</p>\n<p><img alt=\"IMG_7866.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4DX52AZMW4Q8992G0AJ8T.01M8P4DXX25PMVJ6WVRFP5N8Q4.jpg\" /></p>\n<p><br />还有《方块 A 的作弊者》。这说明了什么？反诈宣传还得继续啊。</p>\n<p><img alt=\"IMG_1218.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4FVH77S94JKDMB5XXS119.01M8P4FWDNN299NWKC5129JNYZ.jpg\" /></p>\n<h2>老佛爷百货<br /></h2>\n<p>老佛爷（Galeries Lafayette），这个读起来是挺像老佛爷（拉法耶特）的，但是和清朝的慈禧太后可没关系。<br /><br />老佛爷可以登顶，对面就是巴黎歌剧院。</p>\n<p><img alt=\"IMG_1298.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4HDRYJ1DDSVW918VBNA94.01M8P4HF455Y2JS0K52Y0SYYYG.jpg\" /></p>\n<h2>巴黎圣母院</h2>\n<p>维克多·雨果的小说《巴黎圣母院》就是以这座教堂为名的。<br /><br />第一次去巴黎的时候，因为 2019 年的大火，还没修缮好。2024 年 12 月重新开放，2025 年第二次去的时候终于可以进去了，队伍排啊排，绕了好几圈。<br /><br />当然，这么重要的地方，少不了持枪军人。法国人还是听劝啊，吃亏后就长记性了。<br /><br />已经不记得巴黎圣母院里有什么了，我只记得那个彩色玻璃窗，真好看啊。<br /></p>\n<p><img alt=\"IMG_1139.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4MPTTPHS4YQG6Q2A1YYDS.01M8P4MR03XXCYX4FBB7KBCH8F.jpg\" /></p>\n<h2>卢森堡公园与自由女神</h2>\n<p>卢森堡虽然去不起，但是卢森堡公园还是可以的，而且这里还有一座小型的自由女神像。<br /></p>\n<p><img alt=\"IMG_1193.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4PYRCED8RYG11QQM1J9BK.01M8P4PZY4VKV01090C5RF0JSE.jpg\" /></p>\n<p>纽约的自由女神像就是法国人送给美国人的，这个历史渊源还很复杂。<br /><br />美国要独立，英国人肯定不让，于是爆发了独立战争。美国人需要外援，于是本杰明·富兰克林就去找法国人帮忙，找路易十六（没错，就是那个断了头的路易十六）。<br /><br />英法之间持续了那么久的战争，法国人可能在心想：敌人的敌人就是我的朋友……嗯，和普莱斯一样<br /><br />法国人付出了巨大的代价，，最终美国获得独立。而援助美国的战争开支也加剧了法国的财政危机，成为法国大革命的背景因素之一。<br /><br />结果呢？路易十六最后上了断头台。<br /><br />差不多一百年后，法国人为了纪念美国独立和法美友谊，送给美国人一座自由女神像，1886 年正式揭幕。<br /><br />当然了，法国大革命期间，美国人可是没怎么上心的。1793 年法国与英国开战后，美国选择保持中立。你们美国人啊，真是坏事做绝😂<br /><br />至于那个“你别凡尔赛了”的凡尔赛宫，我反而没去过😂</p>\n<h2>巴黎街头见闻</h2>\n<h3>巴黎房价</h3>\n<p>当时走在街上，正好有一排房地产中介。橱窗里的房价差不多是每平方米一万多欧元，大概离埃菲尔铁塔几百米吧。<br /><br />类比陆家嘴的汤臣一品之类的豪宅，这巴黎小公寓还是便宜。当然了，汤臣一品的物业服务、住宅品质应该比这小公寓好多了，也不能拿普通小公寓和顶级豪宅比。<br /></p>\n<p><img alt=\"IMG_7745.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4TGZ5XSBK85HRK0AWD16R.01M8P4THWSVXWP290KYDDPWABH.jpg\" /></p>\n<p><br />当时正好是有中国血统的 Noa Argamani 获救不久。她在 2023 年 10 月哈马斯袭击音乐节时被劫持，2024 年 6 月 8 日获救，而我是 6 月 22 日去的巴黎。</p>\n<p><img alt=\"IMG_7742.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4WF7PZG6D4CHFB1JH3QTM.01M8P4WFPWYF3F5VR1W45YAKS2.jpg\" /></p>\n<p>哈马斯真不是人。（我上面说啥来着？）</p>\n<h3>巴黎的街边厕所<br /></h3>\n<p>我是不能接受的！就街边一个圆筒，别说有多离谱了，外面都能看到脚。<br /><br />但是，免费啊！和收 1 欧元的厕所、尿裤子比起来，这都不是事。<br /></p>\n<p><img alt=\"IMG_7724.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P4ZNZGPJQ7APE2H7619A5M.01M8P4ZPNABG8EX2ZRZA1DVXP8.jpg\" /></p>\n<h3> Inside Out 2</h3>\n<p>本来我特别喜欢第一部，结果发现，哎嘿，在法国这片子叫《Vice-Versa 2》。有趣啊，反之亦然。要不是标志性的人物，我可认不出来。<br /><br />然后回瑞典就看了，还一起看了小黄人那部《神偷奶爸 4》。<br /></p>\n<p><img alt=\"IMG_7818.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P51W51552C1FY4HBAHPKK2.01M8P51X0FAWG3CP1KHFP5K46R.jpg\" /></p>\n<h3>荷枪实弹的军人<br /></h3>\n<p>在巴黎的一些主要景点能看到荷枪实弹的军人，而且不是手枪，是冲锋枪或者突击步枪这种长枪——注意，不是普通警察，而是参与法国“哨兵行动”（Opération Sentinelle）的现役军人。<br /></p>\n<p><img alt=\"IMG_7822.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P54174PATNT4W0A6NJWFDD.01M8P541X01WF1VJ8TRFDE3MX0.jpg\" /></p>\n<p><br />为啥这样？法国政府在 2015 年《查理周刊》恐怖袭击之后启动了哨兵行动，在重要公共场所部署军人。<br /><br />《查理周刊》是法国一家政治讽刺漫画杂志，经常讽刺各国政治人物、宗教和社会问题。在法国，批评和讽刺宗教原则上受到言论自由保护，当然也有法律规定的边界。<br /><br />然而，在该杂志多次讽刺伊斯兰教先知之后，长期受到极端分子的死亡威胁。2015 年，两名极端分子对《查理周刊》发动了恐怖袭击，造成多人死亡。<br /><br /><strong>我对以宗教为名实施暴力的极端主义非常反感，尤其是激进的宗教极端组织。<br /><br /></strong>世俗主义嘛，国家不受宗教支配，同时保障个人的信仰和言论自由——你信不信和我无关，我有信仰某个宗教的自由，也有不信仰、退出、批评甚至是讽刺的自由。宗教信仰不能成为实施暴力的理由。<br /><br />说起来，马尔默曾经有过焚烧《古兰经》的事情（2023 年 9 月），警方甚至都因此发出警告，告诉人们要小心。<br /><br />哥本哈根当然也有过。丹麦还因为这事修改了法律，禁止在<strong>公共场合或意图广泛传播</strong>的情况下，<strong>不当对待</strong>具有重要宗教意义的经文（《圣经》也包含在内）。<br /><br />另外多提一句，在丹麦，焚烧本国国旗和公开侮辱外国国旗适用的法律并不一样。你想骂骂自家人，那没事，自家人好说话😂<br /><br />OK，跑题了，说回法国……<br /></p>\n<h2>法兰西文明史（好像又跑题了）<br /></h2>\n<p>法国的历史也很复杂。别看我们都叫法国，其实现在的法国已经是第五共和国了，而且不仅是换了五个共和国，国家的政治体制也改了好几个来回。<br /><br />法国大革命之前，法国是王国，也就是路易十六那个年代。大革命期间，法国先建立了君主立宪制，随后废除君主制，建立第一共和国。</p>\n<p>然后就拿破仑称帝，又复辟，共和国，又称帝，翻来覆去的。再然后共和国经历了一战，直到二战法国被德国占领后结束。<br /><br />二战后是第四和第五共和国。第五共和国也就是戴高乐主导建立的新政治体制，半总统制。巴黎机场 CDG 也叫戴高乐机场。<br /><br />法国人可能在拿自己的国家当政治体制试验场吧。从法国大革命开始，什么君主专制、君主立宪制、帝制、共和国，都试过了。<br /><br />自由与民主、民主与效率、平等与财产权、议会与行政权、宗教与国家，这些事情，从两百年前的法国大革命到今天，法国几乎都经历过激烈甚至是惨痛的实验。</p>\n<h2>法国的科学家<br /></h2>\n<p>法国不仅仅是文化艺术和哲学的输出大国，在基础科学领域也有着非常出色的成就。<br /></p>\n<ul>\n<li>拉瓦锡：现代化学之父，就是那个被砍头的。一眨眼砍下的脑袋，哪怕一百年也长不出来了——这是拉格朗日那句著名感叹的大意。至于数眨眼次数的故事，应该只是坊间传闻。</li>\n<li>安培：安培定律、电流单位。</li>\n<li>库仑：库仑定律、电荷单位。</li>\n<li>帕斯卡：压强单位。</li>\n<li>傅里叶</li>\n<li>贝克勒尔：放射性单位</li>\n<li>笛卡尔</li>\n<li>费马</li>\n<li>巴斯德：对，就是那个巴氏杀菌的“巴”。</li>\n</ul>\n<p>怎么样，有没有一种重新读初高中物理、化学、数学、生物学的感觉？<br /><br />在 AI 时代，欧洲之光 Mistral AI 也是法国的公司，不过感觉大家不怎么讨论这件事情，可能也是 Mistral 有一点不太行。</p>\n<h2>重头戏：迪士尼<br /></h2>\n<p>巴黎迪士尼门票挺贵的，分为两个园区。迪士尼的地理位置非常遥远，严格意义上甚至已经出了大巴黎都会区。有一种东京迪士尼其实不在东京，而在千叶的感觉。<br /><br />得坐 RER A 线去，终点站是 Marne-la-Vallée–Chessy。这可是区域快铁，不是普通地铁。</p>\n<p><img alt=\"IMG_7753.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5B9HX633DWRXT6F9YXSYT.01M8P5BAAF4R0D9KFSKXSBR476.jpg\" /></p>\n<p>这么说还是上海迪士尼地道啊，给足了排面。上海专门为整个园区修了个度假区高架路，延长了地铁 11 号线直达迪士尼，改建多条高速公路、高架路，甚至还起名叫上海国际旅游度假区。<br />当然，也可能是因为上海行政区太大了，是巴黎市的几十倍不止。<br />上海迪士尼所在的浦东新区川沙镇，虽然不算市中心，但是也算是浦东很有实力的镇了。<br /><br />搞笑的是，如果你在江苏昆山花桥，还可以坐地铁 11 号线一路坐到迪士尼😂</p>\n<h2>我和 iPhone 的轮流犯蠢</h2>\n<p>那天在下雨，微雨，而我只有短袖，只能瑟瑟发抖。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5GGETRYJVYFSSJE3SFEHZ.01M8P5GH0MENTFS2MP9MTVYX3E.jpg\" /></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5GE77S6P20GG462NXFSNX.01M8P5GERXCPWFE4SAJMFETP9Q.jpg\" /></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5GBZG0B83BSDR00MH54V4.01M8P5GCEWWCWDWC43CC5KTHCT.jpg\" /></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5G9M83JQ9HQTCAHFEMSX5.01M8P5GA684DJ2S7AW88SY5B27.jpg\" /></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5G7JXF86N37T40JQ4G3CJ.01M8P5G875WR15KQE6T1M5WSDF.jpg\" /></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P6D84ZWVWG7900Z8B2MCBB.01M8P6D8XKG7CB1Y006WY7A9WF.jpg\" /></p>\n<p>以下是当时的朋友圈原文：<br /></p>\n<blockquote>在巴黎的第一天，我做了一件蠢事😒</blockquote>\n<blockquote>机场买了火车票 ，进站然后一不小心又出去了🤣工作人员刷他的卡给我放进去了，但是我到站了出不去啊！于是我就……尾随别人出去了🥲</blockquote>\n<blockquote>第二天，我的iPhone做了一件蠢事😒</blockquote>\n<blockquote>在迪士尼，在复仇者联盟的过山车那里，iPhone大概是以为我出车祸了吧，自动打了112 并且给紧急联系人发了信息🥲</blockquote>\n<blockquote>\t</blockquote>\n<blockquote>我在“车”上看到了背包里手机的闪光灯在闪，但是我真的没法腾出手去处理啊🥹</blockquote>\n<blockquote>\t</blockquote>\n<blockquote>腾出手可能就真的凉了🙀</blockquote>\n<blockquote>第三天，去了卢浮宫，我和我的手机都没有做蠢事，我们都很开心</blockquote>\n<p>真的……</p>\n<p><img alt=\"pixelated-image.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5NK9ZZ96GWCKF1ZXPMET9.01M8P5NKN00069GFQ5JD0YH21J.jpg\" /></p>\n<p><br />112 的接线员会不会很无语啊？想象一下：<br /><br />接线员：Bonjour？Bonjour？（内心：也许这个人听不懂法语。）Hello？Hello？Need help？<br /><br />结果听筒里能听到的只有：啊啊啊啊啊啊啊啊……<br /><br />从过山车上下来，我就接到了朋友给我打的电话（微信语音）。笑死，iOS 不仅报警了，还给我的两个紧急联系人发了短信和定位。</p>\n<h2>写在最后</h2>\n<p>为什么我认为，法国是最能代表整个欧洲的国家？<br /><br />因为这个国家，从科学到艺术、从革命到哲学、从工业到奢侈品、从文学到美食，当然还有<s>砍头文化</s>，都可以拿出来说道说道。<br /><br />巴黎不仅是欧洲最重要的旅游城市之一，也是观察现代欧洲发展史的一扇窗口。<br /></p>\n<p><img alt=\"IMG_7711.jpg\" src=\"https://dmesg.app/_emdash/api/media/file/01M8P5QSRBAQ4TJSR5HP3WRFZP.01M8P5R09CHWY2QH2ENX111FK7.jpg\" /></p>\n<p><br />最后的坏消息，从巴黎回来第二天，我发现我的嗓子有点哑，我以为是在迪士尼尖叫喊的。后来才发现，是新冠阳性，真棒，又喜提三天假期。🫠<br /></p>"
                 },
                 {
-                    "title": "Stripe 如何安全收款并避免盗刷与测卡",
-                    "link": "https://dmesg.app/stripe-fraud.html",
-                    "published": "Sat, 03 Aug 2024 08:33:38 +0000",
+                    "title": "离开了陪伴我11年的她",
+                    "link": "https://dmesg.app/wp-emdash.html",
+                    "published": "Tue, 24 Nov 2026 11:20:00 GMT",
                     "published_parsed": [
-                        2024,
-                        8,
-                        3,
-                        8,
-                        33,
-                        38,
-                        5,
-                        216,
+                        2026,
+                        11,
+                        24,
+                        11,
+                        20,
+                        0,
+                        1,
+                        328,
                         0
                     ],
-                    "author": "Benny小土豆",
-                    "summary": "使用Stripe进行收款是一件非常简单的事情，用起来非常舒适，不想写代码就无代码，会写代码还想自己设计前后端可 [&#8230;]"
+                    "author": null,
+                    "summary": "<p>2015年，我和她在一起的时候，没想过自己会写238篇文章。</p>\n<p>11年后，我把她换成了EmDash。对，前任叫WordPress。</p>\n<p>说起来，也不能全怪她。都怪她有一个不争气的爹，隔三岔五就上新闻。每次看到标题里有个CVE，内心都在颤抖。</p>\n<p>虽然管家 docker 很靠谱，能帮我解决很多问题，还能帮我守护安全底线，就像《伊甸之东》里的老李，但是也架不住这么搞啊。</p>\n<p>后来，朋友FriendsA给我介绍了个新的，叫EmDash。我看着还不错…于是我和陪伴了我11年的WordPress分手了，跟EmDash在一起了</p>\n<p>老李倒是跟我走了😂</p>\n<hr />\n<p><br />好了，不玩抽象了。可能不少读者还没注意到变化：我把博客从 WordPress 迁到了 EmDash，原来深度定制的<a href=\"https://github.com/BennyThink/WordPressGit\"> WordPress 主题</a>里，我需要的功能也基本移植过来了。没有 Codex 的辅助，我大概没胆量做这次迁移。</p>\n<p><br />迁移过程中主要用了 GPT-6 Luna，复杂问题则交给 GPT-6.2 Sol 处理。<br /><br />EmDash 可以运行在 Cloudflare Workers 和 D1 上，也可以自托管，并支持 SQLite、PostgreSQL 等数据库。我选择了自托管。<br /></p>\n<hr />\n<h2>迁移流程<br /></h2>\n<p>大致流程是这样的：<br /><br />1. 分析旧主题，列出需要迁移的功能，并用 Markdown 文档整理需求。<br />2. 用  <code>npm create emdash@latest</code> 创建项目模板。<br />3. 把 WordPress 主题放进新项目，配置 <code>.gitignore</code>，方便 Codex 对照旧主题实现功能。<br />4. 在 <code>AGENTS.md</code> 中说明迁移目标、主题复刻要求，以及旧主题的位置。<br />5. 启动开发服务器，用官方插件 EmDash Exporter 导入 WordPress 内容。<br />6. 在 Codex 中打开项目，逐步实现主题和站点功能。<br />7. 部署到测试子域名，检查页面、内容和性能。<br />8. 确认无误后切换正式站点。<br /><br />流程看起来不复杂，实际迁移时还是遇到了一些问题。<br /></p>\n<h2>深度绑定的主题编辑器<br /></h2>\n<p>在 WordPress 上，我一直用经典编辑器。主题还加了一些 Quicktags，比如 v_notice，也支持嵌入网易云音乐、哔哩哔哩等内容。<br /><br />这些功能本身不难迁移，麻烦的是旧文章里的自定义标签。排查导入结果时，我发现 EmDash Exporter 处理这类内容可能会出问题：比如把正文误识别成网易云音乐标签里的文本，结果文章正文丢失。<br /><br />遇到这种情况，需要检查导入后的文章，再决定手动修复还是写脚本批量修复。迁移前最好先抽查几篇包含短代码、嵌入内容和复杂格式的文章，确认它们导入后的样子。</p>\n<h2>登录和邮件</h2>\n<p><br />EmDash 默认使用 Passkey 或通过邮件发送的一次性登录链接。站点上线后我才发现：邮件登录还没配置好，自然也就收不到登录链接。<br /><br />解决办法是配置 SMTP 服务。例如，可以用 Brevo 发送邮件，先通过邮件登录，再配置 Passkey。当然更简单的办法是用 MailHog/Mailplit<br /><br />这次排查还有两个小插曲：<br /><br />1. 我之前使用的 Riseup 已认证身份无法发出邮件。排查了 Cloudflare Email Routing 后，最后发现问题出在 Riseup 这一侧。这是我遇到的个例，具体原因不知道，可能是我SPF配置的问题。<br />2. MailHog 差不多已经死了，上次更新前是4年前，EmDash不支持明文的SMTP，因此需要 STARTTLS ，所以最好用Mailpit，虽然mailhog搞一搞也应该可以</p>\n<h2>性能优化</h2>\n<p><br />我用 ApacheBench做了几轮测试，初始结果显示 EmDash 的响应速度比 WordPress 慢不少，差距大约在 3 到 10 倍。<br /><br />虽然两边使用的数据库不同——EmDash 这边是 SQLite，WordPress 那边是 MySQL——但我觉得数据库差异不足以单独解释这么大的差距。<br /><br />WordPress 之前启用了 WP Super Cache，于是我从缓存入手做了优化：<br /><br />1. 给 EmDash 加上自定义的进程内 LRU 缓存，支持配置容量和 TTL，也能预热缓存。EmDash 自带 Route Caching如果符合站点需求，也可以在配置中启用它。<br />2. 把文章访问量的写入延后处理，减少请求过程中的数据库写入。我的站点开启 SQLite WAL 后，并发写入仍需要控制；访问量更新也可能导致缓存失效。<br /><br />启用缓存并调整访问量写入后，性能基本接近了之前的 WordPress。 <br /></p>\n<h2>补回WordPress缺失的页面<br /></h2>\n<p>迁移后，有些旧链接需要补上兼容处理。例如，WordPress 的 RSS 地址是 <code>/feed</code>，而 EmDash 的 RSS 地址不同。我在后台添加了 301 重定向，让旧地址继续可用。<br /><br />还有一些页面需要根据自己的站点情况补齐，比如 <code>/archives/2025/12</code>这样的年月归档页。<br /></p>\n<h2>备份</h2>\n<p><br />备份方式和以前差不多，甚至更简单：把站点目录通过 <code>rsync</code>复制到备份位置即可。使用 SQLite 时，数据库是文件，整体备份相对直观。<br /></p>\n<hr />\n<p>对于也在考虑从 WordPress 迁到 EmDash 的朋友，希望这些经验能给你一点参考 😂 或许就是下图这样<br /></p>\n<p><img alt=\"distracted.png\" src=\"https://dmesg.app/_emdash/api/media/file/01M85W6R0RR1YXJ3A7Q6DTMKWE.01M85W70HT5G9ABY8ZQGH8X4YG.png\" /></p>\n<p>当然，如果你对这个主题或是Emdash感兴趣，欢迎<a href=\"https://github.com/BennyThink/Blog\">在这里访问使用</a></p>"
+                },
+                {
+                    "title": "我只是想复制个门禁卡👿",
+                    "link": "https://dmesg.app/nfc-clone.html",
+                    "published": "Wed, 16 Sep 2026 10:40:43 GMT",
+                    "published_parsed": [
+                        2026,
+                        9,
+                        16,
+                        10,
+                        40,
+                        43,
+                        2,
+                        259,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>我本来只是想复制一张门禁卡，最后写了个跨平台 NFC 工具</p>\n<p>9 月 10 日，下楼太急。走到车边才发现车没解锁，摸摸裤兜：手机忘拿了，门禁卡也没拿。😅</p>\n<p>脑子飞速运转了一下：</p>\n<ul>\n<li>备用门禁卡放在信箱里，早就被人偷了；</li>\n<li>另一张备用门禁卡在车里，但车打不开；</li>\n<li>手表没办法解锁车，而且是 Wi‑Fi 版，也没办法联系别人帮我开车门；</li>\n<li>甚至手表的离线支付都没开……；</li>\n<li>等了一会儿也没人进出，没法尾随；</li>\n<li>门禁呼叫功能全是坏的。</li>\n</ul>\n<p>最后只能去物业 😂</p>\n<p>物业大姐一脸诧异：“什么？？？”<br />然后护送我到单元门，用手机给我开了门 🤨</p>\n<p>物业办卡要 10 元。我知道门禁卡可以复制——之前就用小妹妹的手机复制过🥺，所以当时就想：不如多准备几张，给自己留点冗余。</p>\n<p>给自己的解决方案是：</p>\n<ul>\n<li>一张放信箱里，希望这次别再被偷；</li>\n<li>一张放电瓶车里；</li>\n<li>再弄一张超小超薄的 NFC 贴纸，贴到 Apple Watch 表带上。⌚️</li>\n</ul>\n<p>既然要准备这么多张卡，想着自己买设备复制，应该比物业办卡便宜，而且还能做成贴纸贴在表带上。<strong>虽然理论上这并不合法</strong>🫠</p>\n<p>后来又顺手研究了一下九号和小鹏 NFC 卡的技术实现。🔍<br /></p>\n<p>研究结果是：九号的 NFC 卡（至少我这个型号）就是普通 MIFARE Classic 卡，扇区密钥都是默认的 FFFFFFFFFFFF，复制起来很简单。小鹏 NFC 卡则本质上是带安全芯片的智能卡：车辆通过专用协议与卡内不可导出的密钥进行加密认证，验证成功才解锁或启动。UID 只是公开编号，单纯复制 UID 基本无效。🔐\n</p>\n<p><br />于是买了 PN532 作为 NFC 读卡器，正好我手上有一个以前<a href=\"https://dmesg.app/fix-ax3600.html\">修路由器时买的 FT232RL</a></p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64RWAZ42879SE069Q1RHY.jpg\" /></p>\n<p>在 Codex 的帮助下，很快写好了 Python 脚本，可以读卡写卡，也能完成我需要的任务。</p>\n<p>其实到这里，我最开始的问题已经解决了。<br />但脚本每次都要运行，虽然可用，还是不够方便。</p>\n<hr />\n<p>搜了一圈后发现，跨平台的 GUI 工具几乎没有：</p>\n<ul>\n<li>一个 MifareTools 只支持 Windows，而且已经停更；😵</li>\n<li>另一个支持 macOS 的工具又不支持 FT232 串口，支持的是 CH340；🤕</li>\n<li>Linux用户？你们不是都自己编译然后用CLI的吗？😵‍💫</li>\n</ul>\n<p>于是想着：既然没找到一个三个平台都好用的，那要不自己弄一个……🤔</p>\n<p>别人没做，那我行我也上。👻</p>\n<p>然后事情就开始失控了。😅</p>\n<p>一个周末、几百万 token 之后，弄出了 NFCX。🚀</p>\n<p><strong>NFCX - NFC eXtended: Cross-platform NFC toolkit for Windows, macOS and Linux.</strong></p>\n<p>该有的功能都有。一行代码没写，我只负责调试和训诫 GPT。🙂</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64SHPZ185WMAYAFJPVNRK.jpg\" /></p>\n<p>欢迎使用：</p>\n<p>官网：<a href=\"https://nfcx.tools/\">https://nfcx.tools <br /></a>GitHub：<a href=\"https://github.com/BennyThink/NFCX\">BennyThink/NFCX </a></p>\n<p>最后一点感受与经验：有 AI 写代码确实很方便，但“一行代码没写”并不等于“一点活没干”。😥<br />需求、架构、实机测试、跨平台兼容、不断发现问题再让 AI 修，最后还是折腾得腰疼。😨</p>\n<p>不过这样的 App 如果让我一边探索一边自己实现，我估计真的得写几个月。尤其 Windows，光编译和打包就来回炸了不知道多少次，各种 patch 才终于跑通。🤯</p>\n<p>所以虽然花掉了几百万 token，但至少把几个月压缩成了一个周末。钱包疼，腰也疼，但东西真的跑起来了。🤐</p>\n<p>当然，也要强调一下：<strong>请仅用于自己拥有或获得明确授权测试的卡片和系统，不要用于任何非法用途</strong>。⚠️</p>\n<p>另外，本文采用了古法写作技术。</p>"
+                },
+                {
+                    "title": "我的欧洲生活 奥地利",
+                    "link": "https://dmesg.app/europe-at.html",
+                    "published": "Mon, 18 May 2026 04:33:50 GMT",
+                    "published_parsed": [
+                        2026,
+                        5,
+                        18,
+                        4,
+                        33,
+                        50,
+                        0,
+                        138,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>如果你的嘴巴或者耳朵不太利索，英文水平稍微差点，说自己要去奥地利和维也纳的时候一定要小心，因为很容易会被听成要去澳大利亚或越南</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64F7ZHSP2WDEYE5D1Z077.jpeg\" /></p>\n<p>来到维也纳的第一眼， 我就被机场里的一个横幅吓到了。瓦……瓦格纳？这不是刚被普京干掉的那个雇佣军的头子的那个瓦格纳吗？啊现在时间是2024年，我在奥地利共和国，不是1914年的奥匈帝国啊😂</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64FWE1K72ZWH3BPGW7X4X.jpeg\" /></p>\n<p>后来看了下下面的字，才发现，哦，原来是个买珠宝手表奢侈品的零售商……</p>\n<h2>奥地利……又一个德国？</h2>\n<p>都讲德语，文化圈基本差不多，历史上曾经还是一家人，甚至连车票都是买了自己去机器上打卡那种。但是最好别和奥地利人说，哎不就是小德国嘛。</p>\n<p>应一位加拿大朋友的邀请，去往奥地利的时候已经是5月9日了，10多天之后就要第一次去台湾并顺路回国。</p>\n<p>维也纳被称作世界音乐之都，因为古典音乐史上许多大牛都在这里生活，莫扎特、贝多芬、舒伯特、斯特劳斯。去金色大厅欣赏高雅艺术，最好不要穿短裤体恤，否则一定会很显眼，因为大部分人都会穿着正式讲究的西装。</p>\n<p>维也纳最出名的景点应该就是 Schönbrunn Palace（美泉宫），这个地方本质上是奥地利曾经的哈布斯堡王朝的宫殿、度假圣地。</p>\n<p>作为一个外行人，我对奥地利的历史不是十分了解，即使是听着解说也听不太明白，只知道谁嫁了谁、谁娶了谁，又跑到别的国家什么的。</p>\n<p>后来慢慢了解到，在神圣罗马帝国时代，奥地利哈布斯堡长期当皇帝</p>\n<p>后来变成了奥匈帝国，像缝合怪一样的国家，历史课本上学到的“斐迪南大公遇刺”，就是奥匈帝国的王储。他的死成为了第一次世界大战的导火索。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64HN2B926R9XGRR5JAKAX.png\" /></p>\n<p>这个人是Franz Joseph I 弗朗茨·约瑟夫一世，奥匈帝国在为超久的皇帝。就是他的继承人（侄子）费迪南被刺杀了。</p>\n<p>弗朗茨的老婆是茜茜公主，当时应该算是欧洲最美的人，特点是长发，性格自由、不喜欢宫廷规矩。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64JGN5RC6RWYCKE1YWGKA.jpeg\" /></p>\n<p>在儿子死后，开始到处旅行，在日内瓦被一个意大利人刺杀。</p>\n<p>一战结束，奥匈帝国解体；二战时又被德国吞并，直到战争结束。</p>\n<h2>奥地利美食</h2>\n<p>Wiener Schnitzel 维也纳炸猪排，听说每个来奥地利的人都要吃</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64NCNAARMP8FFC03BKS48.png\" /></p>\n<p>味道…可能我感觉是看运气，每家的感觉都不一样😂</p>\n<p>奥地利总体来讲对我可能没什么太大吸引力，可能还是不太了解他的历史。</p>\n<p>但是，我敢说我见过凌晨三点的维也纳</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64QXP0XA2FATKCCXDJ8DS.png\" /></p>\n<p>也不知道这群年轻人半夜不睡觉干啥🫠</p>"
+                },
+                {
+                    "title": "我的欧洲生活 英国和爱尔兰",
+                    "link": "https://dmesg.app/europe-uk-ie.html",
+                    "published": "Fri, 08 May 2026 01:21:39 GMT",
+                    "published_parsed": [
+                        2026,
+                        5,
+                        8,
+                        1,
+                        21,
+                        39,
+                        4,
+                        128,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>英国，全称大不列颠及北爱尔兰联合王国，英文 The United Kingdom of Great Britain and Northern Ireland, 名字怪长的，位于欧洲西北部，但是却并不与欧洲大陆直接相连。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63GN759CTNRA4V1YK6HPC.png\" /></p>\n<h2>名字起源</h2>\n<p>小时候第一次知道英国这个国家，是在三年级的英语课本上，当时都管英国叫做 England 英格兰，当时书里还介绍了白金汉宫、伦敦桥等等。</p>\n<p>后来随着时间和阅历的增长，我才发现叫人家England是有失偏颇的。英国是“联合王国”，是由一下四个国家组建而成的：</p>\n<ul>\n<li>England 英格兰🏴󠁧󠁢󠁥󠁮󠁧󠁿</li>\n<li>Scotland 苏格兰🏴󠁧󠁢󠁳󠁣󠁴󠁿</li>\n<li>Wales 威尔士🏴󠁧󠁢󠁷󠁬󠁳󠁿</li>\n<li>Northern Ireland 北爱尔兰</li>\n</ul>\n<p>虽然英格兰的经济政治地位很强，但是用一个国家去指代整体就不那么精准了。精准一些的叫法是Great Britain 大不列颠，但是北爱尔兰又不开心了（也或许很开心）；所以最标准的叫法就是UK</p>\n<p>也因此，英国的车牌目前有GB和UK两种😂</p>\n<h2>路程</h2>\n<p>从欧洲大陆去英国伦敦，一般来说要么坐飞机，要么坐欧洲之星（高铁）</p>\n<p>伦敦一共有五个机场，听着很离谱是吧😱 分别是：</p>\n<ul>\n<li>希思罗机场 Heathrow Airport LHR</li>\n<li>盖特维克机场 Gatwick Airport LGW</li>\n<li>斯坦斯特德机场 Stansted Airport STN</li>\n<li>卢顿机场 Luton Airport LTN</li>\n<li>伦敦城市机场 London City Airport LCY</li>\n</ul>\n<p>看着很多，但是除了 LHR、LGW是主力机场，离城区比较近，剩下的基本上都不太推荐去，尤其是STN 有一种去北京坐飞机结果定位一看竟然在廊坊</p>\n<p>如果是欧洲之星，也就是欧洲的高速铁路，那么就舒服多了，直接可以到伦敦的市中心 圣潘克拉斯站St Pancras International，旁边就是国王十字车站等等</p>\n<h2>签证</h2>\n<p>我持有申根签，英国和爱尔兰并未加入申根区。</p>\n<p>可能是英国人觉得自己是个岛国， 海峡就是天然的屏障（德国人：对对对你说的对），于是就很注重移民、边检，所以就没加入申根区，连带者爱尔兰也没办法加入。</p>\n<p>于是我需要花办签证，并且要交护照、按指纹。好消息就是，英国和爱尔兰之间有BIVS/CTA，也就是说你有英国签证，那么也可以一样进入爱尔兰，只是需要现在英国边检“激活”一下，移民管会在签证那张纸上盖章。</p>\n<p>考虑了一下，哥本哈根离我最近，斯德哥尔摩太远了。虽然理论上讲在申根区旅行需要携带护照+居留卡，交了护照理论上我就是不合法过境了。但是我依旧选择铤而走险😂 当然了火车上根本没人管，我也是趁着这个机会去了趟小美人鱼</p>\n<h2>入境</h2>\n<p>去英国需要离开申根区，这也是我出国以来第一次离开申根区。对于持工作签证的人来说，哥本哈根的边检不会问什么太多的问题，就会问去哪里，呆几天，have a good trip 之类的话，有的甚至懒得说话直接盖章</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63JBXCHBSW1JV3AY04PCD.png\" /></p>\n<p>到了英国之后，那边也是基本上就问来干嘛，去哪，呆几天，住哪，然后就是一个章</p>\n<p>不过，如果选择欧洲之星的话，比如我上次是从布鲁塞尔出发，那么就会先过申根边检，紧接着就是英国边检，之后火车停车后直接下车</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63NPGDK55A0HN9SDESZC9.png\" /></p>\n<h2>景点</h2>\n<p>去英国，最大的好处可能就是没有语言障碍，<a href=\"https://www.bilibili.com/video/BV1X8HSzaEpQ/\">格拉斯哥除外</a>。另外，伦敦地铁没信号，新的开线路，如维多利亚线除外，所以记得提前查好路线截图，尽量站着别坐……看图就懂了</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63QG5SHHZ12EFT947BCDD.png\" /></p>\n<h2>大英博物馆</h2>\n<p>去伦敦可能最该去的地方就是大英博物馆，免费哦！在里面能够看到很多中国的文物，如果能碰上晚清百态特展，那就更好了</p>\n<p>在里面有一个各国钱币的展览，看到了人民币</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63SJ0N2N7CKB007NB5J38.png\" /></p>\n<p>还有津巴布韦元：打印在钱上比打印在纸上便宜</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63V8GK85EXM74XQZ1HZ7A.png\" /></p>\n<p>大英博物馆里有很多展品，可能展品知名度赶不上卢浮宫，毕竟二者定位不同。卢浮宫的定位是“西方艺术顶级收藏”，所以能看到非常多的名画；大英博物馆则是，我要把你的整个文明都搬过来，所以基本上有很多石头、陶片啥的。</p>\n<p>听说英国的国菜是炸鱼薯条，我也在博物馆里吃了一顿</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63X37YVE3VKR87QTFP52X.png\" /></p>\n<p>味道嘛……一般般吧</p>\n<h2>伦敦眼</h2>\n<p>另一个订了票的景点是伦敦眼，摩天轮。你要问我好玩不好玩，那我会说就一个摩天轮有啥好玩的？但是只要你时间选的好，那么拍出来的照片还是挺好看的</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63Y84XQFR3P8263D2NKYG.jpeg\" /></p>\n<h2>大本钟</h2>\n<p>这个也是小学英语课本里的地标了，其实大本钟是 Westminster Palace（威斯敏斯特宫）的一角，这地方其实是英国议会，从伦敦眼上可以看到</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63Z56BYX4JV8RQHWV2SPM.jpeg\" /></p>\n<p>走近了也可以看到</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63ZZQ8WZGQPV37P9T6AMT.jpeg\" /></p>\n<h2>马</h2>\n<p>在一些宫殿出入口，可能会看到骑着马的卫兵，他们一般是现役军人。很多游客都喜欢和马合照，但是记得不要碰马了，我就看到一个游客被吼： Don’t touch the reins（不要碰缰绳）游客真的是当场弹跳起步</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y641ET1QM830S15NTV6DJK.png\" /></p>\n<h2>白金汉宫</h2>\n<p>这个也是小学英语课本经常出现的名字了，长这样</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y642J7YQVVB80VQGH2ZPM6.jpeg\" /></p>\n<p>宫殿前有一个巨大的纪念碑，维多利亚纪念碑。维多利亚是英国女王，维多利亚时代可以说是英国最猛的时代，那个时代有工业革命、海军、工业、殖民全都是世界第一，是日不落帝国。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y643D2KXY4CH73376SVQV2.jpeg\" /></p>\n<h2>伦敦桥与伦敦塔桥</h2>\n<p>London Bridge is falling down,<br />Falling down, falling down...</p>\n<p>伦敦桥和伦敦塔桥都在泰晤士河上，很容易就被弄混。比如这张照片就是我站在伦敦桥上拍摄伦敦塔桥</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y644K6APFPBGQ8QNHQK7X7.jpeg\" /></p>\n<h2>皮卡迪利广场</h2>\n<p>来这个地方，纯粹是因为“故地重游”。在新的《使命召唤：现代战争》中，伦敦的恐怖袭击就发生在这里</p>\n<p>游戏中截图是这样的</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y645B9Z0CQMW7NM0AVBSXV.jpeg\" /></p>\n<p>现实是这样的，可能不是从相同的小巷子走出来的</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y646D38TN4CVB2GEG9TA39.jpeg\" /></p>\n<h2>靶场</h2>\n<p>在第二次去英国的时候，我约上了大学时的同学， 一起去了伦敦边上的靶场玩</p>\n<p>玩了那么多的FPS 终于摸到了真枪😂</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y6476GKXCPK12KP0NY4SQD.jpeg\" /></p>\n<p>不过是 .22LR 半自动AR，价格倒是不贵，比国内便宜的多。真的应该感叹，AR的设计很简洁很好用</p>\n<p>而且有一个这么大的望远式瞄具，很容易命中靶心</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y647YDVJV8BRS8KHV3K0Q9.jpeg\" /></p>\n<p>要是说英国哪里不好，那就是走在左边，连我们公司的英国佬都说，we walk on the wrong side 🤣</p>\n<hr />\n<h1>爱尔兰</h1>\n<p>从英国出境是不需要经过边检的，航空公司会自动报告给相关部门。</p>\n<p>入境爱尔兰需要过边检，都柏林的边检有些严格，不仅问我从哪里来、到哪里去，还问我呆多久，又要看我回程机票</p>\n<p>然后爱尔兰的入境章很大一个，直接半页没了，可能是世界上最大的入境章，大概这样</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y649WA3ZNENWHH1KBR663P.png\" /></p>\n<p>爱尔兰虽然和英国接壤，但是理论上讲，两国政治体制不同，爱尔兰是共和国，英国是君主立宪制国家。</p>\n<p>欧洲最开始都是国王、皇帝什么的，后来因为法国大革命，路易十六丢了脑袋，一战炸没了几个大帝国，</p>\n<p>二战后大家发现国王没啥用不如改共和制</p>\n<p>所以现在欧洲有很多国家都是共和国，反而占大多数。</p>\n<p>同样不同于英国，爱尔兰是欧盟成员国、欧元区；英国已经脱欧、使用英镑。</p>\n<p>爱尔兰的人均GDP为10万多美元，非常离谱，虽然看着挺高，但是大多数学者都认为这个数字很虚。</p>\n<p>因为爱尔兰的税低，所以大多数跨国公司，都把欧洲总部放在爱尔兰，包括Google Apple Meta，</p>\n<p>甚至连我的AdSense广告费都是 Google Ireland 打给我的。</p>\n<p>所以很多公司的利润都会记到爱尔兰头上，GDP是暴涨，但是这并不意味着普通人收入会涨很多。</p>\n<hr />\n<p>爱尔兰与英国有着几百年的爱恨情仇。最开始的时候英格兰实力强大，不停介入统治爱尔兰；</p>\n<p>后来大饥荒爆发，英国政府不太管；</p>\n<p>再后来爱尔兰独立运动爆发，终于从英国独立下来了，但是就留下了一个北爱尔兰问题</p>\n<p>甚至到后来发生了暴力冲突，直到后来签了《贝尔法斯特协议》协议和解了</p>\n<p>都柏林基本上没啥好玩的，我只记得 Temple Bar和Dublin Castle，可以说是挺无聊的一个城市。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64C0F455QD13K7RQJ8V19.png\" /></p>\n<p>都说爱尔兰真正强的是乡下，毕竟机场里都大肆宣扬 welcome to Westeros</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y64E6T4B8FPMHCCG0K9KSV.png\" /></p>\n<p>因为《权力的游戏》很多场景都是在爱尔兰拍的。可惜没有车，去乡下村里可没那么容易。</p>\n<p>关于爱尔兰我真的不记得什么了😂</p>"
+                },
+                {
+                    "title": "iOS通知走代理及其副作用",
+                    "link": "https://dmesg.app/ios-push-proxy.html",
+                    "published": "Wed, 06 May 2026 02:15:38 GMT",
+                    "published_parsed": [
+                        2026,
+                        5,
+                        6,
+                        2,
+                        15,
+                        38,
+                        2,
+                        126,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>前几天时间，Apple似乎对某些国外应用的消息<a href=\"https://x.com/doodlehuang/status/2050416205018562970\">推送通知做了一些手脚</a>，具体表现是某些海外应用收不到通知，但是如果使用非中国大陆IP，又是可以收到通知的。</p>\n<p>一个不完美的解决方案，是将推送相关的域名加入到代理中（使用配置或者模块），并且要确保隧道-包括所有网络-代理APNs是开启的。想知道详细配置办法的可以看这里 <a href=\"https://www.nodeseek.com/post-709310-1\">https://www.nodeseek.com/post-709310-1</a></p>\n<p>如果梯子坏了，那么所有的通知就都失效了</p>\n<p>但是开启包括所有网络，有一些副作用…至少我发现了两个…我花了点时间去查，还以为是tailscale的问题呢😢</p>\n<h2>热点无法使用</h2>\n<p>每次用热点都只能关掉手机上的代理工具，否则会直接断网</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63ERNT1P90TF55V89TCXQ.png\" /></p>\n<h2>CarPlay失效</h2>\n<p>同样的道理😂 关了就好了</p>\n<h2>以后</h2>\n<p>谁知道会怎么样呢…也许是bug，也许是故意而为。</p>"
+                },
+                {
+                    "title": "五一劳动节快乐，顺便来谈谈人人影视分享站的更新",
+                    "link": "https://dmesg.app/labors-day.html",
+                    "published": "Sat, 02 May 2026 10:11:24 GMT",
+                    "published_parsed": [
+                        2026,
+                        5,
+                        2,
+                        10,
+                        11,
+                        24,
+                        5,
+                        122,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>虽然晚了一天，但是还是祝愿大家五一劳动节多多劳动，劳动最光荣。</p>\n<p>这几天给<a href=\"https://yyets.click/home\">人人影视分享站</a>带来了一点更新。之前我自己在站内搜索资源的时候，经常会见到有人分享网盘链接，但是存在两个小问题。</p>\n<p>第一个是链接需要复制粘贴到地址栏才能访问，比较麻烦费事；第二个是有些链接已经失效了，但是只有访问了之后才发现。</p>\n<p>这次更新就解决了一下两个问题，原来是这样的</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63CW9XPBM57K20JDX58DB.png\" /></p>\n<p>现在是这个样子</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63DKTHKP86AJN8YQGAWPB.png\" /></p>\n<p>检测网盘链接是否还有效的算法并不完美，还需要后续继续优化，但是至少现阶段要稍微好用了那么一些。</p>\n<p>另外，过几天会更新一下《我的欧洲生活 - 英国和爱尔兰篇》，希望这次不会鸽太久。</p>"
+                },
+                {
+                    "title": "我的欧洲生活 - 挪威篇",
+                    "link": "https://dmesg.app/europe-no.html",
+                    "published": "Mon, 17 Nov 2025 10:26:54 GMT",
+                    "published_parsed": [
+                        2025,
+                        11,
+                        17,
+                        10,
+                        26,
+                        54,
+                        0,
+                        321,
+                        0
+                    ],
+                    "author": null,
+                    "summary": "<p>离开西班牙后，我便和朋友 Rainman 前往挪威奥斯陆。</p>\n<p>欢迎来到这个世界上最民主、最自由、森林最多、空气最清新的国家——挪威。<br />这里的自来水好喝到可以直接装瓶卖，但物价也高得能让你的钱包瞬间清醒。</p>\n<p>物价的话，换种说法，别的欧洲国家，哪怕是欧洲第一经济体德国，上厕所也只需要1欧元；而挪威，需要20 NOK，大概2欧元；再换一种说法，挪威遍地都是百万富翁；再换一种说法，挪威人周末来瑞典超市扫货。</p>\n<p>一下飞机，就能感受到挪威的空气和别处不一样——格外清新，像是刚穿过森林过滤过的一样。大概是因为这里的森林实在太多了吧。</p>\n<hr />\n<p>奥斯陆这趟行程我们没做太多计划，只顺路去了歌剧院——那是一座既宏伟又亲切的建筑，适合散步、遛娃、拍照打卡。<br />很遗憾，这次我又没拍好😂。只在另一侧拍了水。<br />虽然我不会游泳，但我总是喜欢靠近水的地方——海边、河边、湖边都好。<br />毕竟，全世界的水，终会在某处重逢。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y6380AQKRY5BS2NGS14VKM.jpeg\" /></p>\n<hr />\n<p>从歌剧院往前走，就能到蒙克美术馆。<br />这座馆的氛围有点特别——也许不太适合未成年人参观。<br />毕竟，那幅全世界都认识的抽象画《呐喊（The Scream）》就在这里。我当时就这个表情嗷😱😱😱😱😱😱😱</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y6391R7YC2XW0J0K1GZSS3.jpeg\" /></p>\n<hr />\n<p>挪威是一个挺特别的国家。</p>\n<p>几百年前，当丹麦还是北欧霸主时，挪威只是它的一部分；后来瑞典崛起，挪威又成了瑞典的附庸。</p>\n<p>到了二战时期，因为拥有丰富的自然资源，挪威又被纳粹德国占领。</p>\n<p>战后，欧洲国家纷纷抱团取暖，陆续加入欧盟，但挪威却选择了另一条路。</p>\n<p>也许是被统治惯了，不想再被别人管，挪威没有加入欧盟，却是北约的创始成员国。</p>\n<p>为了与欧盟国家保持良好关系，它又加入了欧洲经济区（EEA），并签署了申根协定。</p>\n<p>挪威使用自己的货币——挪威克朗（NOK），汇率和瑞典克朗（SEK）差不多。</p>\n<p>顺便说一句：欧盟、申根区、欧洲经济区、欧元区、北约——这五个其实完全是不同的概念。</p>\n<hr />\n<p>诺贝尔奖虽然由瑞典人阿尔弗雷德·诺贝尔创立，但有趣的是，六个奖项中唯一的“例外”——和平奖，却是在挪威奥斯陆颁发的。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63B48X1N45P2YGRHQG28E.jpeg\" /></p>\n<p>这背后其实有点历史原因：</p>\n<p>诺贝尔在世时，挪威和瑞典还属于同一个王国，但挪威有自己的议会。</p>\n<p>于是他在遗嘱里特地写明——和平奖由挪威方面负责颁发。</p>\n<p>大概是想在两个“兄弟国家”之间保持点平衡吧。</p>\n<p>所以啊，如果哪年你对和平奖不满意，别去喷瑞典人——这锅得挪威背😂。</p>\n<p><img alt=\"\" src=\"https://dmesg.app/_emdash/api/media/file/01M7Y63C3RMQCGXDZXDG35DD0C.jpeg\" /></p>\n<hr />\n<p>挪威不仅风景壮丽，钱包也异常厚实。</p>\n<p>这个人口不到六百万的国家，凭借北海丰富的石油和天然气资源——尤其是在俄罗斯入侵乌克兰之后——彻底赢麻了。</p>\n<p>欧洲急需新的能源供应，而挪威成了最大的赢家：石油、天然气出口暴涨，财政收入创下历史新高，更别提那个神话一般的“主权基金”了。</p>\n<p>不过，挪威的财富可不止来自地下。</p>\n<p>海里的“金子”——三文鱼，同样为这个国家赚得盆满钵满。</p>\n<p>挪威是世界上最大的三文鱼出口国之一，海水寒冷而纯净，养出的鱼肉鲜嫩肥美。</p>\n<p>哪怕在瑞典超市里，最常见的也是来自邻国挪威的三文鱼。<br />北海既养活了挪威人，也喂饱了半个欧洲。</p>\n<hr />\n<p>挪威还有另一座让人神往的城市——特罗姆瑟（Tromsø），被称作“北极光之城”。</p>\n<p>可惜这两年来，我一直没能踏上那片极光闪烁的天空。</p>\n<p>也许，留一点遗憾，才算是真正的旅途吧。</p>"
                 }
             ],
             "avatar_status": "success",
-            "avatar_load_time": 366,
+            "avatar_load_time": 0,
             "avatar_fallbacks": [
                 "https://ui-avatars.com/api/?name=土豆不好吃&background=6366f1&color=fff&size=128",
                 "https://api.dicebear.com/7.x/avataaars/svg?seed=土豆不好吃",
